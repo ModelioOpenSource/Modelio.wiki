@@ -11,6 +11,10 @@ Beside the big picture this guide provides, the detailed information about the M
 * https://www.modelio.org/documentation/javadoc-4.0/index.html.html[Modelio MDA API JavaDoc] : the detailed description of the Java API
 * https://www.modelio.org/documentation/metamodel-4.0/sitemap.html.html[Modelio metamodel user guide] : detailed description of the Modelio metamodel.
 
+[[Module Developer Guide]]
+Module Developer Guide
+----------------
+
 [[what-is-a-module]]
 *link:What_is_a_module[What is a Module ?]*
 
