@@ -2,9 +2,7 @@ Welcome to the Modelio documentation
 
 You can browse through the Modeler end user manuals and some modules end user manuals by Modelio version.
 To go further with Modelio, you can use Jython scripts to make some automated tasks or develop your own modules using Java language to extend the Modelio tool. In both cases, Modelio offers a rich API for development purpose. Access the Modelio developer API and development guides.
-You can also join our community forum if you need help using our UML/BPMN modeling tool or developing your own scripts or modules.
-
-https://www.modelio.org/forum.html
+You can also join our https://www.modelio.org/forum.html[community forum] if you need help using our UML/BPMN modeling tool or developing your own scripts or modules.
 
 *link:Modelio-User-Documentation[User Documentation]* : This user manual will tell you everything you need to know about Modelio Modeler, its features, its tools and its interface.
 
