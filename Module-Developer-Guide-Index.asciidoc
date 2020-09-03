@@ -17,10 +17,11 @@ Module Developer Guide
 
 [[what-is-a-module]]
 *link:What_is_a_module[What is a Module ?]*
-
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 [[module-or-macro]]
 *link:Module_or_macro[Module or Macro ?]*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 [[modelio-project-concepts]]
 link:Modelio_projects_concepts[Modelio project concepts]
