@@ -4,8 +4,6 @@
 link:About_this_guide[About this guide]
 ++++++++++++++++++++++++++++++++++++++++++++
 
-
-
 [[what-is-a-module]]
 link:What_is_a_module[What is a Module]?
 +++++++++++++++++++++++++++++++++++++++++++++
