@@ -1,5 +1,2 @@
-Welcome to the Modelio wiki!
-
-*link:Modeler-_modeler_interface_main_window[Main window]*
 
 *link:User-Documentation[User Documentation]*
