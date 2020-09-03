@@ -1,8 +1,10 @@
 image:images/logo-modelio-v4.png[Modelio]
 
-[[Modeler-End-User-Documentation]]
-Modeler End User Documentation
-------------------------------
+
+
+[[about-this-guide]]
+About the Modeler End User Documentation
+----------------------------------------
 This user manual will tell you everything you need to know about Modelio Modeler, its features, its tools and its interface.
 
 [[modelio-modeler-interface]]
