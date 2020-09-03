@@ -1,3 +1,4 @@
+image:images/logo-modelio-v4.png[Modelio]
 
 [[modelio-modeler-interface]]
 Modelio Modeler interface
