@@ -57,8 +57,8 @@ link:Module_project_development_structure[Module project development structure]
 
 
 [[module-development-tutorial]]
-Module development tutorial
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:Module-Development-Tutorial[Module development tutorial]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * link:Junit_dev_setting_up_dev_env[Setting up the Development Environment]
 * link:Junit_dev_basics[Creating the module – basics]
