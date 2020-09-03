@@ -1,0 +1,29 @@
+
+
+[[r3220]]
+R3220
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _SequenceFlow_ from an _EventBasedGateway_ must target an __IntermediaryCatchEvent__.
+
+
+
+[[details]]
+Details
++++++++
+
+_Sequenceflows_ from _EventBasedGateways_ are considered as event flows, and can only be caught by an IntermediaryCatchEvent.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have sequence flows leaving from an _EventBasedGateway_ that do not target an __IntermediaryCatchEvent__, you should remove these flows.

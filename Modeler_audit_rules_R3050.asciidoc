@@ -1,0 +1,29 @@
+
+
+[[r3050]]
+R3050
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< part >> Dependency_ must be between two _Requirements_ or between two __Goals__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< part >> Dependency_ defines a sub-__Goal__ or sub-__Requirement__ of a higher- level _Goal_ or _Requirement_ (for example, strategic to operational).
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< part >> Dependency_ which is not between two _Requirements_ or two __Goals__, you should delete it.

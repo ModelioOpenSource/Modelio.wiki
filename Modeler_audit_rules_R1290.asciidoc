@@ -1,0 +1,29 @@
+
+
+[[r1290]]
+R1290
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+_ObjectNodes_ connected by an __ObjectFlow__, with optionally intervening __ControlNodes__, must have compatible types.
+
+
+
+[[details]]
+Details
++++++++
+
+_ObjectNodes_ connected by an __ObjectFlow__, with optionally intervening __ControlNodes__, must have compatible types. In particular, the downstream _ObjectNode_ type must be the same or a super type of the upstream _ObjectNode_ type.
+
+
+
+[[tips]]
+Tips
+++++
+
+When you get an R1290 warning on an ObjectFlow, verify that all downstream _ObjectNodes_ of this flow are the same class or super classes of all the upstream __ObjectNodes__.

@@ -1,0 +1,30 @@
+
+
+[[r2910]]
+R2910
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _extension relationship_ can only reference _Extension Points_ from its targeted __Use Case__.
+
+
+
+[[details]]
+Details
++++++++
+
+An _Extension Point_ is a feature of a _Use Case_ that identifies a point where the behavior of a _Use Case_ can be augmented with elements of another (extending) __Use Case__. Therefore, the referenced _Extension Point_ must be part of the extended Use Case, which is the target of the __extension relationship__.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Choose another _Extension Point_ to reference. This must be part of the extended __Use Case__.
+* Otherwise, make the _extension relationship_ target the _Use Case_ containing the referenced __Extension Point__.

@@ -1,0 +1,21 @@
+
+
+[[r3270]]
+R3270
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The _State_ of a _BpmnItemAwareElement_ must belong to its represented __GeneralClass__.
+
+
+
+[[details]]
+Details
++++++++
+
+If a _BpmnItemAwareElement_ represents a __GeneralClass__, then its _State_ must be owned by that __GeneralClass__.

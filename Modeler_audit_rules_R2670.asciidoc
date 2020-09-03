@@ -1,0 +1,31 @@
+
+
+[[r2670]]
+R2670
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A protocol state machine cannot have history vertices.
+
+
+
+[[details]]
+Details
++++++++
+
+A protocol state machine specifies which operations of the classifier can be called in which state and under which conditions, thus specifying the authorized call sequences on the classifier’s operations. Therefore history vertices should not be used in a protocol state machine.
+
+
+
+[[tips]]
+Tips
+++++
+
+Delete any history vertices from the protocol state machine, or move them to
+
+another state machine (not protocol).

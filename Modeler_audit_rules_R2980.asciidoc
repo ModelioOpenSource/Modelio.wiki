@@ -1,0 +1,29 @@
+
+
+[[r2980]]
+R2980
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< measure >>_ _Dependency_ must be from a _ModelElement_ towards a __Goal__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< measure >>_ _Dependency_ represents an element that will be used to measure the attainment of a __Goal__.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< measure >> Dependency_ towards an element other than a __Goal__, you should remove it.

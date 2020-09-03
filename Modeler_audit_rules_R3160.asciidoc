@@ -1,0 +1,29 @@
+
+
+[[r3160]]
+R3160
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _MessageFlow_ cannot have a Gateway as its source or target.
+
+
+
+[[details]]
+Details
++++++++
+
+_Gateways_ are control nodes that control the flow of a sequence. Only _SequenceFlows_ should connect them.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _MessageFlow_ connecting a __Gateway__, you should change it to a _SequenceFlow_ instead.

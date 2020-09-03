@@ -1,0 +1,29 @@
+
+
+[[r2660]]
+R2660
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A state belonging to a protocol state machine should not have ‘entry’, ‘exit’ or ‘do’ __InternalTransitions__.
+
+
+
+[[details]]
+Details
++++++++
+
+A protocol state machine specifies which operations of the classifier can be called in which state and under which conditions, thus specifying the authorized call sequences on the classifier’s operations. Therefore the state belonging to a protocol state machine should not describe actions.
+
+
+
+[[tips]]
+Tips
+++++
+
+Delete any _InternalTransitions_ from a state belonging to a protocol state machine.

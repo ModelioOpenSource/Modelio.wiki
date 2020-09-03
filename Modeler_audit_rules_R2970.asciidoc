@@ -1,0 +1,29 @@
+
+
+[[r2970]]
+R2970
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _<< assigned >>_ _Dependency_ must be from an __Actor__, an __Interface__, a _Package_ or a _Process_ towards a __Goal__.
+
+
+
+[[details]]
+Details
++++++++
+
+An _<< assigned >> Dependency_ expresses the assigning of a _Goal_ to an owner. This owner is typically an __Actor__, an __Interface__, _Package_ (organizational unit) or __Process__.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have assigned a _Goal_ to an element other than an __Actor__, a _Package_ or a __Process__, you should delete your _<< assigned >>_ __Dependency__.

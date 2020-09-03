@@ -1,0 +1,31 @@
+
+
+[[r2860]]
+R2860
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+Only one _extension/inclusion relationship_ can be defined between two __Use Cases__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _Use Case_ cannot extend and include another _Use Case_ at the same time.
+
+Multiple extensions and inclusions are also forbidden.
+
+
+
+[[tips]]
+Tips
+++++
+
+Remove one of the implicated _extension/inclusion relationship_ depending on what you want to represent.

@@ -1,0 +1,31 @@
+
+
+[[r2010]]
+R2010
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+In a __Dictionary__, the name of each element must be unique.
+
+
+
+[[details]]
+Details
++++++++
+
+Having duplicate names in a _Dictionary_ can be confusing.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename any element with a duplicated name, or move the homonyms into another __Dictionary__.
+
+Do not forget that you can use a _<< homonym >>_ link between __Terms__.

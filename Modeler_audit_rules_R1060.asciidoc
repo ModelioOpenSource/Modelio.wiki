@@ -1,0 +1,32 @@
+
+
+[[r1060]]
+R1060
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An ActivityParameterNode can only have an outgoing ActivityEdge if it represents a BehaviorParameter whose passing mode is “in” or “inout”.
+
+
+
+[[details]]
+Details
++++++++
+
+An ActivityParameterNode that has at least one outgoing ActivityEdge must represent a BehaviorParameter whose passing mode is “in” or “inout”.
+
+
+
+[[tips]]
+Tips
+++++
+
+When you get an R1060 error, you should check that:
+
+* the involved ActivityParameterNode represents a BehaviorParameter
+* the represented BehaviorParameter passing mode is “in” or “inout”

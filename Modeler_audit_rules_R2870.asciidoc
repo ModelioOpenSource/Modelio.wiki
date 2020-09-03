@@ -1,0 +1,29 @@
+
+
+[[r2870]]
+R2870
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+There cannot be any cycles for __extension relationship__.
+
+
+
+[[details]]
+Details
++++++++
+
+A cycle is forbidden for an __extension relationship__.
+
+
+
+[[tips]]
+Tips
+++++
+
+Delete one of the _extension relationship_ of the cycle.

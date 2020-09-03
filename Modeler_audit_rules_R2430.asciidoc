@@ -1,0 +1,29 @@
+
+
+[[r2430]]
+R2430
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+All an __Operation'__s _StateMachines_ must have a different name.
+
+
+
+[[details]]
+Details
++++++++
+
+All _StateMachines_ in an Operation must have a different name in order to distinguish them.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename them so they each have a unique name.

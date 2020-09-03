@@ -1,0 +1,29 @@
+
+
+[[r2850]]
+R2850
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An element cannot have a _<< usage >>_ _Dependency_ towards itself.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< usage >>_ _Dependency_ means an element uses another element; therefore an element using itself has no sense.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have an element that uses itself, you should delete the _Dependency_ or change its destination.

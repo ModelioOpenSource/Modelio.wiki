@@ -1,0 +1,30 @@
+
+
+[[r2340]]
+R2340
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A redefined _Operation_ must belong to a parent or an implemented _Interface_ of the owner of the __Operation__.
+
+
+
+[[details]]
+Details
++++++++
+
+An _Operation_ can only redefine an _Operation_ from implemented _Interfaces_ and parent __Classifiers__.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Remove the redefinition status if it was not intended.
+* Implement or inherit the _Classifier_ or _Interface_ that contains the redefined method.

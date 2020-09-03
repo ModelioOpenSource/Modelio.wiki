@@ -1,0 +1,30 @@
+
+
+[[r2570]]
+R2570
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+If a _Port_ is a behavior __Port__, the _Port_ must be typed either by the _Class_ it belongs to or undefined.
+
+
+
+[[details]]
+Details
++++++++
+
+Any invocation of a behavioral feature on a behavior _Port ___ will be handled by the owning _Classifier_ itself, rather than by any instances that this classifier may contain.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Change the type of the _Port_ to the owning _Classifier_ or to nothing.
+* Change the _Port_ into a classic __Port__.

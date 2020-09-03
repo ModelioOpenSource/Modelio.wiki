@@ -1,0 +1,30 @@
+
+
+[[r2060]]
+R2060
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The _NameSpace_ name must be unique in its container.
+
+
+
+[[details]]
+Details
++++++++
+
+All _NameSpaces_ in a _NameSpace_ must have a different name in order to distinguish them.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Rename the conflicting __NameSpaces__.
+* The conflicting _NameSpaces_ might be duplicates. In this case delete all of them but one.

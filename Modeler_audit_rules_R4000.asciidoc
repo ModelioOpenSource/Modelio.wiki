@@ -1,0 +1,22 @@
+
+
+[[r4000]]
+R4000
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The relationships must comply with the ArchiMate standard.
+
+
+
+[[details]]
+Details
++++++++
+
+Relationships can only be drawn between certain element types. The creation rules are listed in the ArchiMate standard. +
+Although Modelio will prevent non-compliant relationships to be created, some may exist in the model following external model import operations.

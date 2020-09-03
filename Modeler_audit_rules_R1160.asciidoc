@@ -1,0 +1,31 @@
+
+
+[[r1160]]
+R1160
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A target _Pin_ can only be owned by a _CallOperationAction_ or a __SendSignalAction__.
+
+
+
+[[details]]
+Details
++++++++
+
+The target _Pin_ is an _InputPin_ that represents the target object to which the request or signal is sent. Only _CallOperationActions_ or _SendSignalActions_ can own such a __Pin__.
+
+
+
+[[tips]]
+Tips
+++++
+
+This rule is triggered when the “__Self”__ property of a _Pin_ is checked and the owner of the _Pin_ in question is neither a _CallOperationAction_ nor a __SendSignalAction__.
+
+This property can be modified through the “Element” view when the _Pin_ is selected.

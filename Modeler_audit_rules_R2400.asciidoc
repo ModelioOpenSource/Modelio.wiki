@@ -1,0 +1,29 @@
+
+
+[[r2400]]
+R2400
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A destructor cannot have parameters.
+
+
+
+[[details]]
+Details
++++++++
+
+A destructor is a method that destroys the _Classifier_ it belongs to, and does not need any parameters.
+
+
+
+[[tips]]
+Tips
+++++
+
+Remove these parameters, or remove the ‘destructor’ stereotype from the method.

@@ -1,0 +1,31 @@
+
+
+[[r2210]]
+R2210
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A leaf _NameSpace_ cannot be derived.
+
+
+
+[[details]]
+Details
++++++++
+
+A leaf _NameSpace_ is a final namespace, and cannot be further derived.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Make the _NameSpace_ non-final.
+* Make the child NameSpace derive from the parent of the final NameSpace.
+* Remove the derivation link.

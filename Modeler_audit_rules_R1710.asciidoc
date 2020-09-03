@@ -1,0 +1,29 @@
+
+
+[[r1710]]
+R1710
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The ‘Expression’ field for a __Time__-type _Event_ must be defined, whereas the ‘Called operation’ and ‘Instanciated signal’ fields must be empty.
+
+
+
+[[details]]
+Details
++++++++
+
+__Time__-type _Events_ are events that define a time expression.
+
+
+
+[[tips]]
+Tips
+++++
+
+Verify that the expression property is defined, and that the ‘Instanciated signal’ and ‘Call operation’ fields are empty, or change the type of the __Event__.

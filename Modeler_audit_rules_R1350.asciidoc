@@ -1,0 +1,32 @@
+
+
+[[r1350]]
+R1350
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _ObjectNode_ ordering property must be set in accordance with the presence of a selection behavior.
+
+
+
+[[details]]
+Details
++++++++
+
+If an _ObjectNode_ has a selection behaviour, then the ordering of that _ObjectNode_ is “ordered” and vice versa.
+
+
+
+[[tips]]
+Tips
+++++
+
+When you get an R1350 warning on an __ObjectNode__, verify that the following:
+
+* If the _ObjectNode_ has a selection behaviour, you must set its ordering property to “__ordered”__.
+* If the _ObjectNode_ ordering property is set to “__ordered”__, you must set a selection behaviour.

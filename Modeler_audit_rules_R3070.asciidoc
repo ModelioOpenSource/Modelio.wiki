@@ -1,0 +1,29 @@
+
+
+[[r3070]]
+R3070
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< derive >> Dependency_ must be from a _UseCase_ or a _Requirement_ towards a __Requirement__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< derive >> Dependency_ relates a derived _Requirement_ to its source __Requirement__. This typically involves analysis to determine the multiple derived _Requirements_ supported by a source __Requirement__. Derived _Requirements_ generally correspond to _Requirements_ at the next level of the system hierarchy.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< derive >> Dependency_ which is not from a _UseCase_ or a _Requirement_ toward a __Requirement__, you should delete it.

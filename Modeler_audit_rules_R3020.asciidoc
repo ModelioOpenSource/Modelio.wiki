@@ -1,0 +1,29 @@
+
+
+[[r3020]]
+R3020
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< related >>_ _Dependency_ must be must be between two _BusinessRules_ or two __Terms__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< related >>_ _Dependency_ links _BusinessRules_ or _Terms_ that have a semantic connection (they concern similar or related subjects).
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< related >> Dependency_ which is not between two _BusinessRules_ or two __Terms__, you should delete it.

@@ -1,0 +1,29 @@
+
+
+[[r2620]]
+R2620
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+Submachine states should not have entry or exit pseudo states defined.
+
+
+
+[[details]]
+Details
++++++++
+
+Entry and exit pseudo states can only be defined on a composite state, thus they cannot exist in a submachine state.
+
+
+
+[[tips]]
+Tips
+++++
+
+Remove the entry or exit point from the submachine state.

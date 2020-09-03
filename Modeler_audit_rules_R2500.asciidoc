@@ -1,0 +1,30 @@
+
+
+[[r2500]]
+R2500
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An ‘out’ _Parameter_ cannot have a default value.
+
+
+
+[[details]]
+Details
++++++++
+
+An ‘out’ parameter cannot have a default value.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Remove the default value .
+* Change the type of the parameter to ‘in’.

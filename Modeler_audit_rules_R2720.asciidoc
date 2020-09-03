@@ -1,0 +1,31 @@
+
+
+[[r2720]]
+R2720
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _TemplateBinding_ must be created between two elements of the same metaclass or between a _Class_ and a __DataType__.
+
+
+
+[[details]]
+Details
++++++++
+
+When using a template binding, the linked element must have the same properties in order for it to be compatible.
+
+You cannot for example make a _Package_ instanciate a template __Class__.
+
+
+
+[[tips]]
+Tips
+++++
+
+Change the source or target of the __TemplateBinding__.

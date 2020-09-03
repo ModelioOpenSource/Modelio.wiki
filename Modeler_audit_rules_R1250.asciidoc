@@ -1,0 +1,34 @@
+
+
+[[r1250]]
+R1250
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+If a _ForkJoinNode_ has an _ObjectFlow_ in its incoming edges, it must have an _ObjectFlow_ in its outgoing edges and vice versa. The same applies for __ControlFlows__.
+
+
+
+[[details]]
+Details
++++++++
+
+__UML constraint__:
+
+* The edges coming into and going out of a fork node must be either all _ObjectFlows_ or all __ControlFlows__.
+* If a join node has an incoming __ObjectFlow__, it must have an outgoing __ObjectFlow__, otherwise, it must have an outgoing _ControlFlow._
+
+All information entering a _ForkJoinNode_ cannot be lost and all information going out of a ForkJoinNode cannot be created.
+
+
+
+[[tips]]
+Tips
+++++
+
+When you get an R1250 warning on a __ForkJoinNode__, check the consistency of flows going in and out of the __ForkJoinNode__.

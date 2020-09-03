@@ -1,0 +1,29 @@
+
+
+[[r2810]]
+R2810
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+History vertices can have at most one outgoing transition.
+
+
+
+[[details]]
+Details
++++++++
+
+History vertices should target only one state to resume from when the object is reactivated.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a history vertex targeting more than one state, remove the additional transitions.

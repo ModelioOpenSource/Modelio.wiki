@@ -1,0 +1,36 @@
+
+
+[[r2960]]
+R2960
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A __<< synonym >>__, __<< antonym >>__, __<< homonym >>__, __<< related >>__, __<< context >>__, and _<< kind-of >>_ _Dependency_ makes sense between two _Terms_ only.
+
+
+
+[[details]]
+Details
++++++++
+
+Several _Dependencies_ can belong to a _Dictionary_ and can represent the relationship between _Terms:_
+
+* _<< synonym >>_ relates two _Terms_ which have different names but the same meaning
+* _<< antonym >>_ expresses that two _Terms_ have the opposite meaning
+* _<< homonym >>_ relates two _Terms_ which have the same name but a different meaning
+* _<< related >>_ links two _Terms_ which have some semantic connection, but in a less precise way than _<< synonym >>_
+* _<< context >>_ specifies that the meaning of a term is only viable within the context of another term
+* _<< kind-of >>_ relates that a term is a specialization or precision of another term
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have one of these relationships between elements other than __Terms__, you should remove it.

@@ -1,0 +1,29 @@
+
+
+[[r2410]]
+R2410
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _Operation_ cannot own both ‘create’ and ‘destroy’ stereotypes.
+
+
+
+[[details]]
+Details
++++++++
+
+Constructor and destructor are exclusive stereotypes: a method cannot be both a constructor and a destructor.
+
+
+
+[[tips]]
+Tips
+++++
+
+Remove one of the stereotypes.

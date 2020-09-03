@@ -1,0 +1,29 @@
+
+
+[[r1650]]
+R1650
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _Enumeration_ cannot be abstract.
+
+
+
+[[details]]
+Details
++++++++
+
+_Enumerations_ are primitive and are meant to be instantiated, therefore they cannot be abstract.
+
+
+
+[[tips]]
+Tips
+++++
+
+Make the _Enumeration_ concrete.

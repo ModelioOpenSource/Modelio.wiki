@@ -1,0 +1,31 @@
+
+
+[[r1580]]
+R1580
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+__Attributes__, _Associations_ and _Operations_ cannot simultaneously be _abstract_ and __class__.
+
+
+
+[[details]]
+Details
++++++++
+
+The ‘__class’__ status of an __Attribute__, __Association__, or _Operation_ makes them static, meaning only one instance can exist at any given time.
+
+The ‘a_bstract_’ status, by definition, stipulates that an element cannot be instantiated. The two properties are therefore incompatible and cannot both be true at the same time.
+
+
+
+[[tips]]
+Tips
+++++
+
+Choose between these two statuses, and set only one of them to true.

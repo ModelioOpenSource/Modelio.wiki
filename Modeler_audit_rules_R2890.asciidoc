@@ -1,0 +1,29 @@
+
+
+[[r2890]]
+R2890
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _Communication link_ cannot have the same _Actor_ or _Use Case_ at both ends.
+
+
+
+[[details]]
+Details
++++++++
+
+_Communication links_ with the same _Actor_ or _Use Case_ at both ends do not have any meaning in UML.
+
+
+
+[[tips]]
+Tips
+++++
+
+Delete the __Communication link__, or change its destination.

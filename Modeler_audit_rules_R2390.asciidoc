@@ -1,0 +1,30 @@
+
+
+[[r2390]]
+R2390
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A constructor cannot have return parameters.
+
+
+
+[[details]]
+Details
++++++++
+
+A constructor is a method that instanciates the _Classifier_ it belongs to, and does not return anything.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Remove this parameter.
+* Remove the ‘constructor’ stereotype from the method and make it a class method.

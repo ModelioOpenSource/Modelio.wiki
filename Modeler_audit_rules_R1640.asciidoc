@@ -1,0 +1,29 @@
+
+
+[[r1640]]
+R1640
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A maximum of one _ElementImport_ should exist between a _NameSpace_ and another _NameSpace_ or between an _Operation_ and a __NameSpace__.
+
+
+
+[[details]]
+Details
++++++++
+
+Importing the same _NameSpace_ several times is useless in UML.
+
+
+
+[[tips]]
+Tips
+++++
+
+You should remove all the spare import links but one.

@@ -1,0 +1,31 @@
+
+
+[[r1760]]
+R1760
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+There cannot be inconsistency in the multiplicities of an __Instance__.
+
+
+
+[[details]]
+Details
++++++++
+
+The minimum multiplicity must be strictly inferior to the maximum multiplicity.
+
+The minimum multiplicity must not be *.
+
+
+
+[[tips]]
+Tips
+++++
+
+Revise the values of your multiplicities.

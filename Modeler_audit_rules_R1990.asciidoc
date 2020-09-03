@@ -1,0 +1,29 @@
+
+
+[[r1990]]
+R1990
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The name of a _Classifier’s_ _Attributes_ and Roles must be unique in the _Classifier_ and its inherited __Classifiers__.
+
+
+
+[[details]]
+Details
++++++++
+
+The _Attributes_ and _AssociationEnds_ of a _Classifier_ must have a unique name in that __Classifier__. Furthermore, since when inheriting from a __Classifier__, some of its properties are inherited as well, the name must be unique in the Classifier, but also in all its parents.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have several _Attributes_ or _AssociationEnds_ with the same name in a _Classifier_ or its parents, you must rename them so they each have a unique name.

@@ -1,0 +1,29 @@
+
+
+[[r3010]]
+R3010
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< refers >> Dependency_ must link a _BusinessRule_ to a __Term__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< refers >> Dependency_ indicates that the semantics of the _BusinessRule_ refer to the connected __Term__.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< refers >> Dependency_ which is not between a _BusinessRule_ and a __Term__, you should delete it.

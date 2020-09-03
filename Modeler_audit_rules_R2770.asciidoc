@@ -1,0 +1,29 @@
+
+
+[[r2770]]
+R2770
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _JoinPseudoState_ segment must always originate from a state, not a __PseudoState__.
+
+
+
+[[details]]
+Details
++++++++
+
+A join node is a control node that joins together several flows from concurrent states.
+
+
+
+[[tips]]
+Tips
+++++
+
+Transitions targeting a _JoinPseudoState_ and coming from pseudo states should be removed.

@@ -1,0 +1,29 @@
+
+
+[[r1950]]
+R1950
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+_Messages_ of the ‘reply’ type cannot invoke an __Operation__.
+
+
+
+[[details]]
+Details
++++++++
+
+In UML 2.3, a ‘reply’ type _Message_ is a reply from an _Operation_ call, so it cannot call another __Operation__.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a ‘reply’ _Message_ invoking an __Operation__, change the _Message_ kind, or remove the invocation.

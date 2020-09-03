@@ -1,0 +1,29 @@
+
+
+[[r2470]]
+R2470
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A maximum of one _PackageImport_ link should exist between a _NameSpace_ and a __Package__.
+
+
+
+[[details]]
+Details
++++++++
+
+It is usually useless to import the same _Package_ more than once.
+
+
+
+[[tips]]
+Tips
+++++
+
+Remove all spare import links.

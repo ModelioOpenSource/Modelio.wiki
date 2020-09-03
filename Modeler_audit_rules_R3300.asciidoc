@@ -1,0 +1,40 @@
+
+
+[[r3300]]
+R3300
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+Analyst model elements can’t have an empty name.
+
+
+
+[[details]]
+Details
++++++++
+
+The following analyst model elements can’t have an empty name :
+
+* Project
+* Term
+* Dictionary
+* Requirement
+* RequirementContainer
+* Risk
+* RiskContainer
+* Test
+* TestContainer
+
+
+
+[[tips]]
+Tips
+++++
+
+* You may have inadvertently erased the element name. Fix the error by editing the faulty elements and defining a valid name for them.
+* If this error is caused by a faulty macro or module, ask the developer to fix the macro or module.

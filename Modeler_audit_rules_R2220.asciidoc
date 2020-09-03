@@ -1,0 +1,29 @@
+
+
+[[r2220]]
+R2220
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A leaf _NameSpace_ cannot be abstract.
+
+
+
+[[details]]
+Details
++++++++
+
+A leaf _NameSpace_ cannot be further derived, so it must be a concrete __NameSpace__.
+
+
+
+[[tips]]
+Tips
+++++
+
+Make the _NameSpace_ non-final or make it concrete.

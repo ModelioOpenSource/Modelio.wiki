@@ -1,0 +1,29 @@
+
+
+[[r2950]]
+R2950
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+All _Transitions_ leaving a _Fork_ _Vertex_ must target different regions of an orthogonal __State__.
+
+
+
+[[details]]
+Details
++++++++
+
+Regions of an orthogonal _State_ are concurrent flows, so a _Fork Vertex_ should only have targets in different __Regions__.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _Fork_ _Vertex_ targeting _States_ in the same __Region__, you should delete one of the _Transitions_ or move some targets into another __Region__.

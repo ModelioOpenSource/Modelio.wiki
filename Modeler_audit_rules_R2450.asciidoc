@@ -1,0 +1,33 @@
+
+
+[[r2450]]
+R2450
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _Package_ cannot have inheritance links.
+
+
+
+[[details]]
+Details
++++++++
+
+Packages cannot have inheritance links.
+
+They can have import links and package merge links (__PackageMerge__).
+
+
+
+[[tips]]
+Tips
+++++
+
+* Delete the inheritance links.
+* Replace the inheritance links by import links.
+* You can also use package merge links but their semantics are quite complex, so please consult the documentation before using them.

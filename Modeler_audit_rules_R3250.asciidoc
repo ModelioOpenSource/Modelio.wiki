@@ -1,0 +1,29 @@
+
+
+[[r3250]]
+R3250
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+_Processes_ and _SubProcesses_ should have at least one _StartEvent_ and one __EndEvent__.
+
+
+
+[[details]]
+Details
++++++++
+
+_Processes_ and _SubProcesses_ represent an independent process, and a process is represented with a single sequence, starting with a __StartEvent__, and ending with an __EndEvent__.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a sequence that does not start with a _StartEvent_ and end with an __EndEvent__, you should add them to your sequence to make it right.

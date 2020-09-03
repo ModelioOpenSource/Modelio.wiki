@@ -1,0 +1,31 @@
+
+
+[[r3060]]
+R3060
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< satisfy >>_ or _<< verify >>_ _Dependency_ must be from a _ModelElement_ towards a __Requirement__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< satisfy >> Dependency_ describes how a design or an implementation model satisfies one or more __Requirements__, and a system modeler specifies the system design _ModelElements_ that are intended to satisfy the __Requirement__. A _“description”_ _Note_ on the _<< satisfy >>_ _Dependency_ may explain how the _Requirement_ is satisfied.
+
+A _<< verify >> Dependency_ defines how a test case verifies a __Requirement__. A test case is intended to be used as a general mechanism to represent any of the standard verification methods for inspection, analysis, demonstration or test.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< satisfy >>_ or _<< verify >>_ _Dependency_ which is not from a _ModelElement_ toward a __Requirement__, you should delete it.

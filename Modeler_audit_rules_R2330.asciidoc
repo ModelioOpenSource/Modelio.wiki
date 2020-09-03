@@ -1,0 +1,29 @@
+
+
+[[r2330]]
+R2330
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+All an __Operation'__s _Parameters_ must have a different name.
+
+
+
+[[details]]
+Details
++++++++
+
+_Parameters_ are uniquely identified by their name.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename the __Parameters__.

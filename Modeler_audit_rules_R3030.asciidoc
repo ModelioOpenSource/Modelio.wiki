@@ -1,0 +1,33 @@
+
+
+[[r3030]]
+R3030
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< refine >> Dependency_ must be between either:
+
+1.  A _ModelElement_ and a _Requirement_
+2.  A __BusinessRule__, an _Activity_ or an _Operation_ and a __BusinessRule__.
+3.  A _ModelElement_ and an _Archimate_ element.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< refine >> Dependency_ describes how a _ModelElement_ can be used to further refine a _Requirement_ or a B_usinessRule__. For example, a__ UseCase _or_ Activity _diagram may be used to refine a text-based functional_ Requirement_.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< refine >>_ _Dependency_ which is not between two compatible elements, you should delete it.

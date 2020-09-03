@@ -1,0 +1,31 @@
+
+
+[[r1180]]
+R1180
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _ControlFlow_ cannot have an _ObjectNode_ at one of its ends.
+
+
+
+[[details]]
+Details
++++++++
+
+All edges coming into or going out of _ObjectNodes_ must be __ObjectFlows__.
+
+However, _ObjectNodes_ can be marked as “Control type”, in which case they can have _ControlFlows_ going in or out.
+
+
+
+[[tips]]
+Tips
+++++
+
+The “Control type” property of an _ObjectNode_ can be modified through the “Element” view when said _ObjectNode_ is selected.

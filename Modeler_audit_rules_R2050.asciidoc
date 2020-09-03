@@ -1,0 +1,115 @@
+
+
+[[r2050]]
+R2050
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+Some elements cannot be anonymous.
+
+
+
+[[details]]
+Details
++++++++
+
+In UML, elements of the following metaclasses must always have a name:
+
+        AnalystProject
+
+        Artifact
+
+        Attribute
+
+        AttributeLink
+
+        Class
+
+        Collaboration
+
+        CollaborationUse
+
+        Component
+
+        DataType
+
+        Dictionary
+
+        Enumeration
+
+        EnumerationLiteral
+
+        EnumeratedPropertyType
+
+        Event
+
+        Interface
+
+        Link
+
+        Node
+
+        NoteType
+
+        Operation
+
+        Package
+
+        Parameter
+
+        Project
+
+        Property
+
+        PropertyEnumerationLitteral
+
+        PropertySet
+
+        PropertyType
+
+        Requirement
+
+        RequirementContainer
+
+        Signal
+
+        StateMachine
+
+        Stereotype
+
+        TagType
+
+        Term
+
+        ActivityDiagram
+
+        BpmnProcessCollaborationDiagram
+
+        BpmnSubProcessDiagram
+
+        CommunicationDiagram
+
+        SequenceDiagram
+
+        StateMachineDiagram
+
+        ClassDiagram
+
+        DeploymentDiagram
+
+        ObjectDiagram
+
+        UseCaseDiagram
+
+
+
+[[tips]]
+Tips
+++++
+
+Edit the name property of the element.

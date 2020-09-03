@@ -1,0 +1,29 @@
+
+
+[[r1420]]
+R1420
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+_Actors_ and _UseCases_ can only have binary __Associations__.
+
+
+
+[[details]]
+Details
++++++++
+
+Use case diagrams only use binary associations. If you want to link an actor to many use cases, use several links.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have an n-ary link in a use case diagram, consider breaking it into several links.

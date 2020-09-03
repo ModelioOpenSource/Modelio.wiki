@@ -1,0 +1,29 @@
+
+
+[[r2690]]
+R2690
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An element cannot have a _TemplateBinding_ towards itself.
+
+
+
+[[details]]
+Details
++++++++
+
+A template class cannot instanciate itself.
+
+
+
+[[tips]]
+Tips
+++++
+
+Review your template instanciation.

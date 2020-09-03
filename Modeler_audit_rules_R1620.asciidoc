@@ -1,0 +1,29 @@
+
+
+[[r1620]]
+R1620
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A concrete _Classifier_ cannot have abstract __Operations__.
+
+
+
+[[details]]
+Details
++++++++
+
+A class which has abstract methods cannot be instantiated, it is then definitively abstract.
+
+
+
+[[tips]]
+Tips
+++++
+
+Either make the class abstract or make the methods non-abstract.

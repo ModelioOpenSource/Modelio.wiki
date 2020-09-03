@@ -1,0 +1,32 @@
+
+
+[[r1550]]
+R1550
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+If a _BindableInstance_ has a type and a represented feature, the type of the instance must be compatible with the type of this feature.
+
+
+
+[[details]]
+Details
++++++++
+
+A part can represent an __Attribute__, an _AssociationEnd_ or a __Port__.
+
+* In the case of an _Attribute_ or a __Port__, the type of the _BindableInstance_ must be the same type as the _Attribute_ or the __Port__.
+* If it represents an __AssociationEnd__, it must be the same type as the owner of one of the _Associations’s_ other __AssociationEnds__.
+
+
+
+[[tips]]
+Tips
+++++
+
+Change the type of your instance, or change which model element it represents.

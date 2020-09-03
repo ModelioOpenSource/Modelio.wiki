@@ -1,0 +1,29 @@
+
+
+[[r1980]]
+R1980
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The name of a __Classifier__’s _Attributes_ and _AssociationEnds_ must be unique.
+
+
+
+[[details]]
+Details
++++++++
+
+The _Attributes_ and _AssociationEnds_ of a _Classifier_ represent variables that can be identified by their names, so they must have a unique name in that Classifier.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename the __Classifier__’s _Attributes_ and _AssociationEnds_ so they each have a unique name in the __Classifier__.

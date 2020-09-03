@@ -1,0 +1,31 @@
+
+
+[[r1470]]
+R1470
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The name of a qualifier must be unique among all _AssociationEnd_ qualifiers.
+
+
+
+[[details]]
+Details
++++++++
+
+Having multiple qualifiers with the same name can be confusing.
+
+Furthermore it is not supported by most programming languages when generating code from the model.
+
+
+
+[[tips]]
+Tips
+++++
+
+Give a unique name to each qualifier of your association role.

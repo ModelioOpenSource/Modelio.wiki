@@ -1,0 +1,30 @@
+
+
+[[r2540]]
+R2540
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The interfaces provided by a _Port_ must be implemented by the _Class_ that types the __Port__.
+
+
+
+[[details]]
+Details
++++++++
+
+A port can only provide interfaces visible to it, which are the interfaces implemented by its represented classifier.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Add the provided _Interface_ to the implemented interfaces of the classifier.
+* Provide an implemented interface instead.

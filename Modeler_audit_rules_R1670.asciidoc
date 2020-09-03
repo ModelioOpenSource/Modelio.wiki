@@ -1,0 +1,29 @@
+
+
+[[r1670]]
+R1670
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+_EnumerationLiterals_ defined in an _Enumeration_ must have a unique name.
+
+
+
+[[details]]
+Details
++++++++
+
+An _Enumeration_ enumerates several properties defined by their name, also called __EnumerationLiterals__. These properties must all have different names in order to be distinguished from another.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename the _EnumerationLiterals_ so they have a unique name in the enumeration.

@@ -1,0 +1,29 @@
+
+
+[[r1820]]
+R1820
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _Gate_ cannot cover a __Lifeline__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _Gate_ can only belong to an _Interaction_ or an __InteractionUse__.
+
+
+
+[[tips]]
+Tips
+++++
+
+A _PartDecomposition_ , which inherits _InteractionUse, i_s represented in a Sequence Diagram by a_ Lifeline__. This may be a cause of confusion because the__ Lifeline _will visually be covered by_ Gates _while these_ Gates _really belong to the_ PartDecomposition _that decompose the_ Lifeline_.

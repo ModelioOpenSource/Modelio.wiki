@@ -1,0 +1,29 @@
+
+
+[[r2990]]
+R2990
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A _<< guarantee >> Dependency_ must be from a _Requirement_ towards a __Goal__.
+
+
+
+[[details]]
+Details
++++++++
+
+A _<< guarantee >> Dependency_ indicates that the advent or success of the original _Requirement_ guarantees that the _Goal_ will be reached.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have a _<< guarantee >> Dependency_ which is not from a _Requirement_ towards a __Goal__, you should update or delete it.

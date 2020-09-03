@@ -1,0 +1,29 @@
+
+
+[[r2270]]
+R2270
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+All an __Operation__’s _Collaborations_ must have a different name.
+
+
+
+[[details]]
+Details
++++++++
+
+The _Collaborations_ inside an _Operation_ must all have a different name in order to distinguish them.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename the conflicting __Collaborations__.

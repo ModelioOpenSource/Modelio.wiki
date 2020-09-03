@@ -1,0 +1,29 @@
+
+
+[[r3040]]
+R3040
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _<< implement >> Dependency_ must be from a _Process_ or a _Class_ towards a __BusinessRule__.
+
+
+
+[[details]]
+Details
++++++++
+
+An _<< implement >> Dependency_ defines a link between a _Process_ or _Activity_ describing the _BusinessRule_ and the _BusinessRule_ itself.
+
+
+
+[[tips]]
+Tips
+++++
+
+If you have an _<< implement >> Dependency_ which is not from a _Process_ or a _Class_ to a __BusinessRule__, you should delete it.

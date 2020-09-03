@@ -1,0 +1,29 @@
+
+
+[[r1740]]
+R1740
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _InformationFlow_ should convey information.
+
+
+
+[[details]]
+Details
++++++++
+
+_InformationFlows_ are meant to convey information.
+
+
+
+[[tips]]
+Tips
+++++
+
+If your _InformationFlow_ does not convey any information, it should be removed, or you should make it convey information.

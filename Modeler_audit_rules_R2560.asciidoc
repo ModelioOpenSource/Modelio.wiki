@@ -1,0 +1,30 @@
+
+
+[[r2560]]
+R2560
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A behavior _Port_ must provide at least one __Interface__.
+
+
+
+[[details]]
+Details
++++++++
+
+A behavior _Port_ must provide at least one __Interface__.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Add a provided _Interface_ to the __Port__.
+* Remove the ‘behavior’ flag from the __Port__.

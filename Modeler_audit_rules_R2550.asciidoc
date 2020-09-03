@@ -1,0 +1,30 @@
+
+
+[[r2550]]
+R2550
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+If a _Port_ is a behavior port, its provided interfaces must be implemented by the _Class_ it belongs to.
+
+
+
+[[details]]
+Details
++++++++
+
+Any invocation of a behavioral feature on a behavior _Port_ will be handled by the owning _Classifier_ itself, so the _Classifier_ must implement the _Port_ provided __Interfaces__.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Implement the missing provided interfaces.
+* Change the status of the port to make it a classic port, and type it with the classifier that implements the interfaces you need.

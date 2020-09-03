@@ -1,0 +1,29 @@
+
+
+[[r2920]]
+R2920
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _Extension Point_ can only be referenced by an __extension relationship__.
+
+
+
+[[details]]
+Details
++++++++
+
+An _Extension Point_ is a feature of a _Use Case_ that identifies a point where the behavior of a Use Case can be augmented with elements of another (extending) __Use Case__. Therefore, only _extension relationship_ can reference an __Extension Point__.
+
+
+
+[[tips]]
+Tips
+++++
+
+Replace the incriminated _inclusion relationship_ with an __extension relationship__.

@@ -1,0 +1,29 @@
+
+
+[[r1280]]
+R1280
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+ObjectFlows may not have Actions at both end.
+
+
+
+[[details]]
+Details
++++++++
+
+An object flow is an activity edge that only passes object and data tokens.
+
+
+
+[[tips]]
+Tips
+++++
+
+When you get a R1280 warning on an ObjectFlow, check that it does not connect action nodes.

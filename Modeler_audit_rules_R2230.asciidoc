@@ -1,0 +1,30 @@
+
+
+[[r2230]]
+R2230
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+A root _NameSpace_ cannot inherit from any other __NameSpace__.
+
+
+
+[[details]]
+Details
++++++++
+
+By definition a root namespace is the top level namespace, so it cannot inherit from another __NameSpace__.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Make the parent NameSpace root instead of this one.
+* Remove the root state on the __NameSpace__.

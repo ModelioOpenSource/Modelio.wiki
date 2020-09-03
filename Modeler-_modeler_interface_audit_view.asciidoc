@@ -72,3 +72,202 @@ The Audit report dialog
 * The *Reported issue* field provides a reminder of the audit rule violation.
 * The *Linked elements* field provides information on any other elements which are involved in the audit rule violation. This is the case, for example, for dependency cycles, where the dialog will display all the elements involved in the cycle.
 * The *Information zone* displays further information on the problem, and provides advice on how to fix it.
+
+[[audit-rules-list]]
+Audit rules list
+----------------
+
+* **link:Modeler_audit_rules_R1000[R1000]**: A Model Element cannot abstract itself.
+* **link:Modeler_audit_rules_R1010[R1010]**: The top Partitions of an Activity must not have a Super-Partition.
+* **link:Modeler_audit_rules_R1020[R1020]**: The source and the target of a Flow must be contained in the same Structured Activity Node.
+* **link:Modeler_audit_rules_R1030[R1030]**: The source and the target of a Flow must be owned by the same Activity.
+* **link:Modeler_audit_rules_R1040[R1040]**: An Activity Parameter Node must be represeneted by a Behavior Parameter owned by the same Activity.
+* **link:Modeler_audit_rules_R1050[R1050]**: An Activity Parameter Node cannot have both incoming and outgoing edges.
+* **link:Modeler_audit_rules_R1060[R1060]**: Activity Parameter Nodes with no incoming flow and one or more outgoing flow must have a Behavior Parameter with “In” or “In/Out” parameter passing mode.
+* **link:Modeler_audit_rules_R1070[R1070]**: Activity Parameter Nodes with no outgoing flow and one or more incoming flow must have a Behavior Parameter with “Out” or “In/Out” parameter passing mode.
+* **link:Modeler_audit_rules_R1080[R1080]**: All Partitions of the same nesting level must represent Parts of the same Classifier.
+* **link:Modeler_audit_rules_R1090[R1090]**: If a Sub-Partition is non-external and represents a Classifier then the represented Classifier must be nested in the Classifier represented by its Super-Partition or be the extremity of a Composition with the latter.
+* **link:Modeler_audit_rules_R1100[R1100]**: If a Sub-Partition represents a Part nested in a Classifier then its Super-Partition must represent the Classifier or an instance of the latter.
+* **link:Modeler_audit_rules_R1110[R1110]**: There must be one to one correspondence between: (A) the Pins of a Call Behavior Action, and (B) the In, Out, InOut or Return Behavior Parameters of the called Behaviour.
+* **link:Modeler_audit_rules_R1130[R1130]**: The type and the maximum cardinality of a Call Action'’s Pin must match the type and max multiplicity of the represented Parameter.
+* **link:Modeler_audit_rules_R1140[R1140]**: There must be one to one correspondence between: (A) the Pins of a Call Operation Action, and (B) the In, Inout, Out and Return parameters of the called Operation.
+* **link:Modeler_audit_rules_R1150[R1150]**: The Call Operation Action or Send Signal Action has more than one target Pin.
+* **link:Modeler_audit_rules_R1160[R1160]**: A target Pin can only be owned by Call Operation Actions and Send Signal Actions
+* **link:Modeler_audit_rules_R1170[R1170]**: The type of the target Pin must be the same as the type that owns the Operation.
+* **link:Modeler_audit_rules_R1180[R1180]**: Control Flows may not have Object Nodes at either end, except for Object Nodes with control type.
+* **link:Modeler_audit_rules_R1190[R1190]**: The Decision-Merge Node is used both as a Decision node and as a Merge node at the same time.
+* **link:Modeler_audit_rules_R1200[R1200]**: The edges coming into and out of a Decision Merge Node must be either all Object Flows or all Control Flows.
+* **link:Modeler_audit_rules_R1230[R1230]**: Only Control Flows can have Initial Nodes as their source.
+* **link:Modeler_audit_rules_R1250[R1250]**: If a Fork/Join Node has an Object Flow in its incoming edges, it must have an Object Flow in its outgoing edges and vice versa. The same applies for Control Flows.
+* **link:Modeler_audit_rules_R1280[R1280]**: Object Flows may not have Actions at both end.
+* **link:Modeler_audit_rules_R1290[R1290]**: Object Nodes connected by an Object Flow, with optionally intervening control nodes, must have compatible types. In particular, the downstream Object Node type must be the same or a super type of the upstream Object Node type.
+* **link:Modeler_audit_rules_R1300[R1300]**: Object Nodes connected by an Object Flow, with optionally intervening control nodes, must have the same upper bounds.
+* **link:Modeler_audit_rules_R1310[R1310]**: An edge with constant weight may not target an Object Node, or lead to an Object Node downstream with no intervening actions and with an upper bound less than the weight.
+* **link:Modeler_audit_rules_R1320[R1320]**: An Object Flow must not be simultaneusly multi-cast and multi-receive.
+* **link:Modeler_audit_rules_R1350[R1350]**: If an Object Node has a ‘'Selection behavior’‘, then the ’‘Ordering’‘ of the Object Node is ordered and vice versa.
+* **link:Modeler_audit_rules_R1360[R1360]**: Input Pins may have outgoing edges only when both the following conditions are met: (1) they are on Actions that are Structured Nodes, and (2) these edges must target a Node contained by the Structured Node.
+* **link:Modeler_audit_rules_R1370[R1370]**: Output Pins may have incoming edges only when both the following conditions are met: (1) they are on Actions that are Structured Nodes, and (2) these edges must come from a node contained by the Structured Node.
+* **link:Modeler_audit_rules_R1380[R1380]**: There must be one to one correspondence between: (A) the Pins of a Send Signal Action, and (B) the attributes of the sent Signal.
+* **link:Modeler_audit_rules_R1390[R1390]**: The max cardinality of an argument Pin must be the same as for the represented Attribute.
+* **link:Modeler_audit_rules_R1400[R1400]**: An Activity Parameter Node can only belong to an Activity.
+* **link:Modeler_audit_rules_R1410[R1410]**: Only one Association End of an Association can be aggregate or composite.
+* **link:Modeler_audit_rules_R1420[R1420]**: Actors and UseCases can only have binary Associations.
+* **link:Modeler_audit_rules_R1430[R1430]**: Multiplicities of an AssociationEnd must be consistent: MultiplicityMin cannot be ‘*’ and MultiplicityMin must be inferior to MultiplicityMax.
+* **link:Modeler_audit_rules_R1450[R1450]**: If an association is a composition, then the opposite maximum multiplicity must be 1.
+* **link:Modeler_audit_rules_R1460[R1460]**: A public association oriented from a public Classifier cannot be linked to a private or protected Classifier.
+* **link:Modeler_audit_rules_R1470[R1470]**: The name of an AssociationEnd’s qualifiers must be unique.
+* **link:Modeler_audit_rules_R1480[R1480]**: An Attribute must be typed by a primitive type.
+* **link:Modeler_audit_rules_R1490[R1490]**: In an instance, the type of an instantiated attribute must be in the instantiated class or in its parent classes.
+* **link:Modeler_audit_rules_R1500[R1500]**: In an instance, the name of an instantiated attribute must be the same as the corresponding attribute.
+* **link:Modeler_audit_rules_R1520[R1520]**: The name of a BindableInstance must be unique in it Classifier.
+* **link:Modeler_audit_rules_R1530[R1530]**: An association or a port should have a name.
+* **link:Modeler_audit_rules_R1540[R1540]**: A BindableInstance’s RepresentedFeature must not refer itself, directly or indirectly.
+* **link:Modeler_audit_rules_R1550[R1550]**: If a BinbdableInstance has a type and has a represented feature, the type of the instance must be compatible with the type of this feature.
+* **link:Modeler_audit_rules_R1560[R1560]**: Sub classes of an active class must be active.
+* **link:Modeler_audit_rules_R1580[R1580]**: Attributes, Associations and Operations cannot simultaneously be abstract and class.
+* **link:Modeler_audit_rules_R1590[R1590]**: Primitive GeneralClass cannot have associations.
+* **link:Modeler_audit_rules_R1600[R1600]**: A primitive class cannot have collaborations.
+* **link:Modeler_audit_rules_R1610[R1610]**: A primitive class cannot have state machines.
+* **link:Modeler_audit_rules_R1620[R1620]**: A non-abstract Classifier cannot have abstract methods.
+* **link:Modeler_audit_rules_R1640[R1640]**: A maximum of one ElementImport must exist between a NameSpace and another NameSpace or between an Operation and a NameSpace.
+* **link:Modeler_audit_rules_R1650[R1650]**: An Enumeration cannot be abstract.
+* **link:Modeler_audit_rules_R1660[R1660]**: An enumeration is always primitive.
+* **link:Modeler_audit_rules_R1670[R1670]**: EnumlerationLitteral defined in an Enumeration must have an unique name.
+* **link:Modeler_audit_rules_R1680[R1680]**: For a Call-type Event, the ‘Called operation’ field must be defined, whereas the ‘Instanciated signal’ must be empty.
+* **link:Modeler_audit_rules_R1690[R1690]**: The ‘Expression’ field for a Change-type Event must be defined, whereas the ‘Called operation’ and ‘Instanciated signal’ fields must be empty.
+* **link:Modeler_audit_rules_R1700[R1700]**: The ‘Instantiated signal’ field for a signal-type Event must be defined, whereas the ‘Called operation’ and ‘Expression’ fields must be empty.
+* **link:Modeler_audit_rules_R1710[R1710]**: The ‘Expression’ field for a Time-type Event must be defined, whereas the ‘Called operation’ and ‘Instanciated signal’ fields must be empty.
+* **link:Modeler_audit_rules_R1720[R1720]**: An abstract NameSpace should only inherit from an abstract NameSpace.
+* **link:Modeler_audit_rules_R1730[R1730]**: A generalisation must be created between two model elements of the same type, except in the case of a signal, which can specialize a Signal or a Class.
+* **link:Modeler_audit_rules_R1740[R1740]**: An InformationFlow should convey information.
+* **link:Modeler_audit_rules_R1750[R1750]**: Repetition of names is forbidden for all AtrributeLinks.
+* **link:Modeler_audit_rules_R1760[R1760]**: There cannot be inconsistency in the multiplicities of an Instance
+* **link:Modeler_audit_rules_R1780[R1780]**: The name of an Instance must be unique in its NameSpace.
+* **link:Modeler_audit_rules_R1790[R1790]**: An instance must have a name, or the instantiation association must be defined.
+* **link:Modeler_audit_rules_R1800[R1800]**: If an Operator is of type opt, loop, break or neg, there cannot be more than one Operand.
+* **link:Modeler_audit_rules_R1810[R1810]**: An actual Gate on an InteractionUse must reference a formal Gate contained by the referenced Interaction.
+* **link:Modeler_audit_rules_R1820[R1820]**: A gate cannot cover a lifeline.
+* **link:Modeler_audit_rules_R1830[R1830]**: A PartDecomposition cannot receive ‘create’ or ‘destroy’ messages.
+* **link:Modeler_audit_rules_R1860[R1860]**: In an interface, the visibility of all Features must be public.
+* **link:Modeler_audit_rules_R1870[R1870]**: An interface cannot be implemented twice by the same class or the same component.
+* **link:Modeler_audit_rules_R1910[R1910]**: A Link that instantiates an association must be coherent with this association.
+* **link:Modeler_audit_rules_R1950[R1950]**: Messages of type ‘reply’ cannot invoke an Operation.
+* **link:Modeler_audit_rules_R1960[R1960]**: A message must have the same name as the invoked Operation.
+* **link:Modeler_audit_rules_R1970[R1970]**: A TemplateParameterSubstitution must reference a TemplateParameter.
+* **link:Modeler_audit_rules_R1980[R1980]**: The names of a Classifier’s Attributes and AssociationEnds must be unique.
+* **link:Modeler_audit_rules_R1990[R1990]**: The name of a Classifier’s inherited Attributes and Roles must be unique.
+* **link:Modeler_audit_rules_R2010[R2010]**: In a Dictionary, the name of each element must be unique.
+* **link:Modeler_audit_rules_R2030[R2030]**: In a PropertyContainer, the name of each EnumerationPropertyType must be unique.
+* **link:Modeler_audit_rules_R2050[R2050]**: Some elements must have a name.
+* **link:Modeler_audit_rules_R2060[R2060]**: The name of a NameSpace must be unique in its NameSpace.
+* **link:Modeler_audit_rules_R2080[R2080]**: In a PropertySet, the name of each Property must be unique.
+* **link:Modeler_audit_rules_R2100[R2100]**: In a EnumerationPropertyType, the name of each PropertyEnumerationLiteral must be unique.
+* **link:Modeler_audit_rules_R2120[R2120]**: In a PropertyContainer, the name of each PropertySet must be unique.
+* **link:Modeler_audit_rules_R2140[R2140]**: In a PropertyContainer, the name of each PropertyType must be unique.
+* **link:Modeler_audit_rules_R2160[R2160]**: In an Analyst Container, the name of each element must be unique.
+* **link:Modeler_audit_rules_R2170[R2170]**: The name of a Behavior must be unique in its NameSpace.
+* **link:Modeler_audit_rules_R2180[R2180]**: No cycles can exist in a NameSpace inheritance graph.
+* **link:Modeler_audit_rules_R2190[R2190]**: A maximum of one generalization may exist between two namespaces.
+* **link:Modeler_audit_rules_R2200[R2200]**: A NameSpace cannot both derive and import another NameSpace.
+* **link:Modeler_audit_rules_R2210[R2210]**: A leaf NameSpace cannot be derived.
+* **link:Modeler_audit_rules_R2220[R2220]**: A leaf NameSpace cannot be abstract.
+* **link:Modeler_audit_rules_R2230[R2230]**: A root NameSpace cannot inherit from any other NameSpace.
+* **link:Modeler_audit_rules_R2240[R2240]**: There can be no inter-package/inter-component dependency cycle.
+* **link:Modeler_audit_rules_R2250[R2250]**: All operations in a Classifier must have a different signature from inherited public and protected operations. Except for constructor, destructor and redefined operations.
+* **link:Modeler_audit_rules_R2260[R2260]**: Each Operation in a Classifer must have a different signature.
+* **link:Modeler_audit_rules_R2270[R2270]**: All an Operation’s Collaborations must have a different name.
+* **link:Modeler_audit_rules_R2330[R2330]**: All an Operation’s Parameters must have a different name.
+* **link:Modeler_audit_rules_R2340[R2340]**: A redefined Operation must belong to a parent or an implemented Interface of the owner of the Operation.
+* **link:Modeler_audit_rules_R2350[R2350]**: A private Operation cannot be redefined.
+* **link:Modeler_audit_rules_R2360[R2360]**: The visibility of an Operation cannot be greater than that of the Operations it redefines.
+* **link:Modeler_audit_rules_R2370[R2370]**: A class (static) Operation cannot be redefined.
+* **link:Modeler_audit_rules_R2380[R2380]**: An abstract Operation must not redefine a concrete Operation.
+* **link:Modeler_audit_rules_R2390[R2390]**: A constructor cannot have return parameters.
+* **link:Modeler_audit_rules_R2400[R2400]**: A destructor cannot have any kind of parameters.
+* **link:Modeler_audit_rules_R2410[R2410]**: An operation cannot own both ‘create’ and ‘destroy’ stereotypes.
+* **link:Modeler_audit_rules_R2420[R2420]**: An Operation must have the same signature as the Operation it redefines.
+* **link:Modeler_audit_rules_R2430[R2430]**: All an Operation’s StateMachines must have a different name.
+* **link:Modeler_audit_rules_R2440[R2440]**: An Operation cannot belong to an Enumeration.
+* **link:Modeler_audit_rules_R2450[R2450]**: A package cannot have inheritance links.
+* **link:Modeler_audit_rules_R2470[R2470]**: A maximum of one PackageImport link may exist between a NameSpace and a Package.
+* **link:Modeler_audit_rules_R2500[R2500]**: An ‘out’ Parameter cannot have a default value.
+* **link:Modeler_audit_rules_R2510[R2510]**: There cannot be any direct link between two Class Ports.
+* **link:Modeler_audit_rules_R2520[R2520]**: If a Port runs a delegation towards an internal part, it must provide at least one interface.
+* **link:Modeler_audit_rules_R2530[R2530]**: If a Port receives a delegation from an internal part, it must provide at least one interface.
+* **link:Modeler_audit_rules_R2540[R2540]**: The interfaces provided by a port must be implemented by the Class that types the Port.
+* **link:Modeler_audit_rules_R2550[R2550]**: If a Port is a behavior port, its provided interfaces must be implemented by the Class it belongs to.
+* **link:Modeler_audit_rules_R2560[R2560]**: A behavior Port must provide at least one interface.
+* **link:Modeler_audit_rules_R2570[R2570]**: If a Port is a behavior port, the type of the port must be either the Class it belongs to or undefined.
+* **link:Modeler_audit_rules_R2580[R2580]**: A region cannot contain more than one deep history state.
+* **link:Modeler_audit_rules_R2590[R2590]**: A region cannot contains more than one initial state.
+* **link:Modeler_audit_rules_R2600[R2600]**: A state machine or a state cannot have two states with the same name.
+* **link:Modeler_audit_rules_R2610[R2610]**: Only submachine states can have connection point references.
+* **link:Modeler_audit_rules_R2620[R2620]**: Submachine states should not have entry or exit pseudo states defined.
+* **link:Modeler_audit_rules_R2630[R2630]**: A region cannot contain more than one shallow history state.
+* **link:Modeler_audit_rules_R2640[R2640]**: The context of a state machine cannot be an interface.
+* **link:Modeler_audit_rules_R2650[R2650]**: The context of a protocol state machine must be a Classifier.
+* **link:Modeler_audit_rules_R2660[R2660]**: A state in a protocol state machine cannot have entry, exit, or do activity actions.
+* **link:Modeler_audit_rules_R2670[R2670]**: A protocol state machine cannot have history vertexes.
+* **link:Modeler_audit_rules_R2680[R2680]**: The number of parameter of a TaggedValue must be the same as the number of parameter defined in the TaggedValue declaration.
+* **link:Modeler_audit_rules_R2690[R2690]**: An element cannot have a TemplateBinding towards itself.
+* **link:Modeler_audit_rules_R2700[R2700]**: A TemplateBinding can only substitute each TemplateParameter of the instantiated element once.
+* **link:Modeler_audit_rules_R2720[R2720]**: A TemplateBinding must be created between two elements of the same type or between a Class and a DataType.
+* **link:Modeler_audit_rules_R2730[R2730]**: A TemplateBinding must substitute all the TemplateParameters of the instanciated template element, and the TemplateParameterSubstitution must be defines in the same order as the TemplateParameters.
+* **link:Modeler_audit_rules_R2740[R2740]**: In a TemplateBinding, the TemplateParameterSubstitution must belong to the instantiated template element.
+* **link:Modeler_audit_rules_R2750[R2750]**: A transition from a fork or join pseudo state should not have guards or triggers.
+* **link:Modeler_audit_rules_R2760[R2760]**: A fork segment must always target a state.
+* **link:Modeler_audit_rules_R2770[R2770]**: A join segment must always originate from a state.
+* **link:Modeler_audit_rules_R2780[R2780]**: Transitions outgoing pseudostates may not have a trigger (except for those coming out of the initial pseudostate).
+* **link:Modeler_audit_rules_R2790[R2790]**: A transition from one region to another in the same immediate enclosing composite state is not allowed.
+* **link:Modeler_audit_rules_R2800[R2800]**: An initial vertex can have at most one outgoing transition.
+* **link:Modeler_audit_rules_R2810[R2810]**: History vertices can have at most one outgoing transition.
+* **link:Modeler_audit_rules_R2820[R2820]**: The target of a transition cannot be an initial vertex.
+* **link:Modeler_audit_rules_R2830[R2830]**: The source of a transition cannot be a final vertex.
+* **link:Modeler_audit_rules_R2840[R2840]**: A transition should have only one of Processed, Effects, or BehaviorEffet defined.
+* **link:Modeler_audit_rules_R2850[R2850]**: An element cannot have a usage dependency towards itself.
+* **link:Modeler_audit_rules_R2860[R2860]**: A maximum of one extension/inclusion relationship may exist between two Use Cases.
+* **link:Modeler_audit_rules_R2870[R2870]**: There must be no cycle in Use Cases extension relationship graph.
+* **link:Modeler_audit_rules_R2880[R2880]**: There must be no cycle in Use Cases inclusion relationship graph.
+* **link:Modeler_audit_rules_R2890[R2890]**: A communication link cannot have the same Actor or Use Case as its source and target.
+* **link:Modeler_audit_rules_R2900[R2900]**: An extension relationship must reference at least one Extension Point.
+* **link:Modeler_audit_rules_R2910[R2910]**: An extension relationship can only reference the target’s Extension Points.
+* **link:Modeler_audit_rules_R2920[R2920]**: Extension Points can only be referenced by an extension relationship.
+* **link:Modeler_audit_rules_R2930[R2930]**: Message and Communication Message cannot have both Signal and Operation properties defined.
+* **link:Modeler_audit_rules_R2940[R2940]**: All transitions incoming a join vertex must originate in different regions of an orthogonal state.
+* **link:Modeler_audit_rules_R2950[R2950]**: All transitions outgoing a fork vertex must target states in different regions of an orthogonal state.
+* **link:Modeler_audit_rules_R2960[R2960]**: Synonym, antonym, homonym, context, and kind-of dependencies can only link two terms.
+* **link:Modeler_audit_rules_R2970[R2970]**: An Assigned dependency must be from an Actor, an Interface, a Package, or a Process, toward a Goal.
+* **link:Modeler_audit_rules_R2980[R2980]**: A Measure dependency must be from a ModelElement toward a Goal.
+* **link:Modeler_audit_rules_R2990[R2990]**: A Guarantee dependency must be from a Requirement toward a Goal.
+* **link:Modeler_audit_rules_R3000[R3000]**: Positive influence and Negative influence dependencies must be between two Goals.
+* **link:Modeler_audit_rules_R3010[R3010]**: A refers dependency must be between a Business Rule and a Term.
+* **link:Modeler_audit_rules_R3020[R3020]**: A related dependency must be must be between two Business Rules or two Terms.
+* **link:Modeler_audit_rules_R3030[R3030]**: A refine dependency must be between either: 1) from a Model Element or a Requirement towards a Requirement 2) from a Business Rule, an Activity or an Operation towards a Business Rule.
+* **link:Modeler_audit_rules_R3040[R3040]**: An implement dependency must be from a Process or a Class towards a Business Rule.
+* **link:Modeler_audit_rules_R3050[R3050]**: A part dependency must be between two Requirements or between two Goals.
+* **link:Modeler_audit_rules_R3060[R3060]**: A satisfy or verify dependency must be from a ModelElement towards a Requirement.
+* **link:Modeler_audit_rules_R3070[R3070]**: A derive dependency must be from a UseCase or a Requirement towards a Requirement.
+* **link:Modeler_audit_rules_R3080[R3080]**: All FlowNodes should be part of a sequence starting with a StartEvent and finishing with an EndEvent.
+* **link:Modeler_audit_rules_R3090[R3090]**: A SequenceFlow cannot have its source or target in different Process.
+* **link:Modeler_audit_rules_R3100[R3100]**: A SequenceFlow in a SubProcess must have its origin and target in the same SubProcess.
+* **link:Modeler_audit_rules_R3110[R3110]**: A SequenceFlow cannot target a StartEvent nor have an EndEvent as its source.
+* **link:Modeler_audit_rules_R3120[R3120]**: A LinkThrowEvent must be linked to a LinkCatchEvent.
+* **link:Modeler_audit_rules_R3130[R3130]**: A MessageFlow cannot target an EndEvent or an IntermediateThrowEvent, or have a StartEvent or an IntermediateCatchEvent as its source.
+* **link:Modeler_audit_rules_R3140[R3140]**: All outgoing SequenceFlow from an EventBasedGateway or a ParallelGateway must have its guard empty.
+* **link:Modeler_audit_rules_R3150[R3150]**: A MessageFlow cannot link two elements in the same Process.
+* **link:Modeler_audit_rules_R3160[R3160]**: A MessageFlow cannot have a Gateway as its source or target.
+* **link:Modeler_audit_rules_R3180[R3180]**: A FlowElement (and respectively a BaseElement) cannot have a SequenceFlow (respectively a MessageFlow) towards itself.
+* **link:Modeler_audit_rules_R3190[R3190]**: A DataAssociation cannot target a DataInput nor have a DataOutput as its source.
+* **link:Modeler_audit_rules_R3200[R3200]**: A LinkThrowEvent should have the same name as the targeted LinkCatchEvent .
+* **link:Modeler_audit_rules_R3220[R3220]**: A SequenceFlow outgoing from an EventBasedGateway must target an IntermediaryCatchEvent.
+* **link:Modeler_audit_rules_R3230[R3230]**: All SequenceFlows outgoing from an ExclusiveGateway must have a guard, except for the default SequenceFlow.
+* **link:Modeler_audit_rules_R3250[R3250]**: Process and SubProcess should have at least one StartEvent and one EndEvent.
+* **link:Modeler_audit_rules_R3260[R3260]**: The model should not contain missing elements.
+* **link:Modeler_audit_rules_R3270[R3270]**: The State of a BpmnItemAwareElement must belong to its represented GeneralClass.
+* **link:Modeler_audit_rules_R3280[R3280]**: A FlowElement must be part of a lane.
+* **link:Modeler_audit_rules_R3290[R3290]**: A SequenceFlow must exist to support DataAssociations.
+* **link:Modeler_audit_rules_R3300[R3300]**: Analyst elements must have a non-empty name.
+* **link:Modeler_audit_rules_R3310[R3310]**: Dependency should follow recommended direction in Analyst models.
+* **link:Modeler_audit_rules_R3320[R3320]**: A MessageFlow should start from a SendTask/ThrowEvent/Participant and end on a ReceiveTask/CatchEvent/Participant.
+* *link:Modeler_audit_rules_R4000[R4000]* : The relationships must comply with the ArchiMate standard.
+* *link:Modeler_audit_rules_R4010[R4010]* : The relationships to and from a Junction must be of the same kind.

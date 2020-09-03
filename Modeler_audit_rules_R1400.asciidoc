@@ -1,0 +1,29 @@
+
+
+[[r1400]]
+R1400
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+An _ActivityParameterNode_ can only belong to an __Activity__.
+
+
+
+[[details]]
+Details
++++++++
+
+An _ActivityParameterNode_ cannot belong to __ActivityPartition__, a _StructuredActivityNode_ or a __Clause__.
+
+
+
+[[tips]]
+Tips
+++++
+
+When you get an R1400 error, move the incriminated _ActivityParameterNode_ in an __Activity__.

@@ -1,0 +1,29 @@
+
+
+[[r2170]]
+R2170
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+The name of a _Behavior_ must be unique in its __NameSpace__.
+
+
+
+[[details]]
+Details
++++++++
+
+Having duplicate names can be confusing.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename any element with a duplicate name, or move one of them into another __NameSpace__.

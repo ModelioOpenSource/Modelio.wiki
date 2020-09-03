@@ -1,0 +1,33 @@
+
+
+[[r2530]]
+R2530
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+If a _Port_ receives a delegation from an internal part, it must require at least one interface.
+
+
+
+[[details]]
+Details
++++++++
+
+A received delegation is a _Connector_ linking a _Port_ of a _Class_ or _Component_ from a part of the same class.
+
+A _Port_ receiving a delegate _Connector_ should have a required interface in order to have something to ask.
+
+
+
+[[tips]]
+Tips
+++++
+
+* Add a required interface to the port.
+* Check the delegate Connector navigation direction.
+* Remove the delegation.

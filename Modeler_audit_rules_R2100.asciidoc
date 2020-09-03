@@ -1,0 +1,29 @@
+
+
+[[r2100]]
+R2100
+-----
+
+
+
+[[summary]]
+Summary
++++++++
+
+In an __EnumerationPropertyType__, the name of each _PropertyEnumerationLiteral_ must be unique.
+
+
+
+[[details]]
+Details
++++++++
+
+Having duplicate names can be confusing.
+
+
+
+[[tips]]
+Tips
+++++
+
+Rename any element with a duplicated name.
