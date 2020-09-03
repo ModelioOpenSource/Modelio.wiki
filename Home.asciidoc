@@ -1,5 +1,5 @@
 
-*link:User-Documentation[User Documentation]*
+*link:Modelio-User-Documentation[User Documentation]*
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]*
 
