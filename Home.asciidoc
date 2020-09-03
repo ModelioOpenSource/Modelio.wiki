@@ -1,5 +1,2 @@
-Welcome to the Modelio wiki!
 
-
-
-*link:User Documentation[User Documentation]*
+*link:User-Documentation[User Documentation]*
