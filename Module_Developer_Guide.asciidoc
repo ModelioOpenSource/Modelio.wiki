@@ -1,0 +1,7 @@
+
+
+[[module-development-tutorial]]
+Module development tutorial
+---------------------------
+
+The module development guide can be downloaded http://forge.modelio.org/attachments/download/5030/moduleDevTutos.pdf[here]

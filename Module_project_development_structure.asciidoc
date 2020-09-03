@@ -1,0 +1,38 @@
+
+
+[[module-development-structure]]
+Module development structure
+----------------------------
+
+A Module is a set of Java, XML and resource files preferably organized in an Eclipse project, before being packaged in a compressed archive (.jmdac). This file can be deployed in user projects and executed in Modelio.
+
+
+
+[[maven-development-structure]]
+Maven development structure
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A Maven Archetype for module developement project is available in the https://repository.modelio.org/archetype-catalog.xml.html[modelio public repository].
+
+....
+          https://repository.modelio.org
+
+          <groupId>org.modelio</groupId>
+          <artifactId>modelio-module-archetype</artifactId>
+          <version>4.0.0.00</version>
+....
+
+The structure is presented in Illustration 1: Maven Module structure. It is basically an Eclipse Maven project with a conf directory containing all the elements that are specific to the Modelio module and should be packaged with it. The driving files are :
+
+1.  **pom.xml**: is a Maven build file used to compile and package the module into a jmdac file;
+2.  **src/main/conf/module.xml**: contains all the declarations of Modelio module objects such as the module, profiles, stereotypes, tag and note types, commands and module parameters. Must be valid according to the https://forge.modelio.org/projects/modelio3-moduledevelopersmanuals-devguide-400/files.html[module_conf.xsd] XSD shema.
+3.  *src/main/conf/module*.properties* which contains the mandatory resources required by the module. It contains mainly the pretty names and the descriptions of the module and module elements (commands, annotations, etc). As a standard Java property file, one file per language is supported.
+
+Beside these files, some directories require comments : * **src/main/conf/res**: contains the resources of the module elements (icons, etc)
+
+image:images/Module_project_development_structure_maven_module_structure.png[image] +
+*Illustration 1: Maven Module structure*
+
+'''''
+
+link:Module_concepts[<< Previous] link:Index[Index] link:Junit_module_design[Next >>]

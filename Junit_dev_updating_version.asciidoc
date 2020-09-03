@@ -1,0 +1,21 @@
+
+
+[[updating-version]]
+Updating version
+----------------
+
+Each time a module is delivered to users, its version should be increased. To do this, change it in your pom.xml file.
+
+*pom.xml*
+
+Version attribute should be changed.
+
+....
+1    <groupId>org.modelio</groupId>
+2    <artifactId>junit</artifactId>
+3    <version>1.0.01</version>
+....
+
+'''''
+
+link:Junit_dev_packaging[<< Previous] link:Index[Index] link:Debugging_the_module_with_eclipse[Next >>]

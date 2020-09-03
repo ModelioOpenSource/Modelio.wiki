@@ -1,0 +1,53 @@
+
+
+[[setting-up-the-development-environment]]
+Setting up the Development Environment
+--------------------------------------
+
+The development of a Modelio module will be carried out with the http://www.eclipse.org/home/[Eclipse] tool for code editing, packaging and debugging.
+
+Eclipse is not mandatory to develop Modelio module, other Java IDE like Netbeans can be used as long as they can use maven. Nevertheless they probably require adaptations of the provided template and described procedures which are beyond the scope of this document.
+
+
+
+[[maven-project]]
+Maven Project
+^^^^^^^^^^^^^
+
+A Maven Archetype for module developement project is available in https://repository.modelio.org/archetype-catalog.xml.html[modelio public repository].
+
+....
+<groupId>org.modelio</groupId>
+<artifactId>modelio-module-archetype</artifactId>
+<version>4.0.0.00</version>
+....
+
+1.  Install Maven Plugin on Eclipse (http://www.eclipse.org/m2e/[m2eclipse eclipse project])
+2.  Create a Maven Project based on the modelio-module-archetype Archetype
+* Launch Eclipse
+* Select __File –> New –> Project…__,
+* Select *Maven Project*
+* Register the modelio public repository as a new Remote Repository.
++
+....
+        Catalog File : https://repository.modelio.org/archetype-catalog.xml
+....
++
+image:images/Junit_dev_setting_up_dev_env_modelio_repository.png[image]
+* Select modelio-module-archetype Archetype.
+* Specify the project informations.
++
+....
+          Group Id : org.modelio
+          Artifact ID : junit
+          Version : 1.0.00
+          Package : org.modelio.junit
+          Module Name : JUnit
+....
++
+image:images/Junit_dev_setting_up_dev_env_maven_project.png[image]
+* This is it, finish to create the project!
+
+'''''
+
+link:Junit_module_design[<< Previous] link:Index[Index] link:Junit_dev_basics[Next >>]
