@@ -4,5 +4,5 @@ You can also join our community forum if you need help using our UML/BPMN modeli
 
 *link:Modelio-User-Documentation[User Documentation]* : This user manual will tell you everything you need to know about Modelio Modeler, its features, its tools and its interface.
 
-*link:Module-Developer-Guide-Index[Module Developer Guide]*
+*link:Module-Developer-Guide-Index[Module Developer Guide]* : This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial. 
 
