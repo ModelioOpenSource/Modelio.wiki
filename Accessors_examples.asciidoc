@@ -1,0 +1,97 @@
+
+
+[[model-api-accessor-examples]]
+Model API – Accessor examples
+-----------------------------
+
+Modelio v4.0
+
+Quick outline:
+
+1.  link:#Example-1-Getting-the-name-of-a-Class[Getting the name of a Class]
+2.  link:#Example-2-Getting-the-sub-elements-of-a-ModelTree[Getting the sub-elements of a ModelTree]
+
+
+
+[[example-1-getting-the-name-of-a-class]]
+Example 1: Getting the name of a Class
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Here is described how to find the method that will retrieve the name of a Class using the metamodel documentation.
+
+A first look in the https://www.modelio.org/documentation/metamodel-4.1/sitemap.html.html[metamodel documentation] for the _Class_ metaclass shows the following figure:
+
+image:images/Accessors_examples_ClassMetamodel.png[Class diagram]
+
+From the above diagram, we can navigate the inheritance tree of the `Class` metaclass up to the `ModelElement` metaclass where the _name_ attribute can be found.
+
+The accessors naming rules state that to determine the name of an attribute getter method, just add the *get* prefix to the name of the attribute. In our case this produces the *_getName()_* method which is defined on _ModelElement_ but is perfectly callable on a _Class_ object because of the inheritance tree. The method returns the class name.
+
+The corresponding code is:
+
+....
+1Class aClass = ... // some code to get a Class instance
+2String name = aClass.getName();
+....
+
+To change the Class object name, use a setter accessor. For a simple cardinality attribute, the accessors naming rules recommend to add the set prefix to the attribute name. Here we get the `setName()` method defined on `IModelElement`.
+
+The corresponding code is:
+
+....
+1Class aClass = ... // some code to get a Class instance
+2aClass.setName("new name");
+....
+
+*Warning:*
+
+___________________________________________________________________________________________________________________________________________________________________________________
+For accessors that modify the model, please carefully read the link:Model_Services#Transactions-API[Transaction API] page, which explains some major model modification rules.
+___________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+[[example-2-getting-the-sub-elements-of-a-modeltree]]
+Example 2: Getting the sub-elements of a ModelTree
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Here is described how to find the name of the method that will enable you to retrieve all ModelTree type elements (Class, Package …) defined in a ModelTree, using the metamodel documentation.
+
+The above diagram extracted from the metamodel documentation, shows a composition relationship between ModelTree objects. The role found on the component side of the composition is called __OwnedElement__.
+
+image:images/Accessors_examples_ModelTreeMetamodel.png[fig3]
+
+The accessors naming rules state that to determine the name of the method to use, just add the *get* prefix to to the name of the role for which you want the getter method. This produces the _getOwnedElement()_ which is defined on _ModelTree_ and returns the _ModelTree_ sub-elements.
+
+The corresponding code is:
+
+....
+1Package owner = ... // some code to get a Package instance
+2List<ModelTree> sub_elements = owner.getOwnedElement();
+....
+
+To add a ModelTree to a parent, just modify the list returned by `getOwnedElement()`. All modifications to the list do modify the model.
+
+The corresponding code is:
+
+....
+1Package owner  = ...  // some code to get a Package instance
+2Class   aClass = ...  // some code to get a Class instance
+3owner.getOwnedElement().add( aClass );
+....
+
+For single cardinality association roles, use a setter accessor. The accessors naming rules recommends to add the _set_ prefix to the role name. Here we get the `setOwner()` method defined on `ModelTree`.
+
+The corresponding code is:
+
+....
+1Package owner  = ...  // some code to get a Package instance
+2Class   aClass = ...  // some code to get a Class instance
+3aClass.setOwner( owner );
+....
+
+*Warning:*
+
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+For accessors that modify the model or the lists returned by the getter accessors, please carefully read the link:Model_Services#Transactions-API[Transaction API] page, which explains some major model modification rules.
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________

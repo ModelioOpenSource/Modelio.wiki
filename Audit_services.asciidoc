@@ -1,0 +1,101 @@
+
+
+[[audit-services]]
+Audit services
+--------------
+
+Modelio v4.0
+
+Modelio API audit services provide a programmatic access to Modelio audit functions.
+
+Modelio' audit permanently checks the changes in the model, whether these changes are carried out by a end-user or by a program (module). The performed controls are of two kind:
+
+* Core controls
+* Audit rules
+
+Core controls are checked by Modelio for each batch of modifications of the model (See https://forge.modelio.org/projects/modelio-moduledevelopersmanuals-api-410/wiki/Model_services#Transactions.html[Transactions]) and before the changes are committed. The role of the core controls is to protect the Modelio core implementation from errors that could lead to severe defects in the model (including crashing in the worst cases). The core controls cannot be disabled or customized. They are run synchronously in any case prior to committing any changes in the model.
+
+Audit rules check the model against UML rules to help designing a well-formed model. Some audit rules produce errors report while some others produce warnings or simple tips. Audit rules are run asynchronously after some changes have been committed in a separate background thread. An Audit rule cannot cancel or prevent a model change even if this change is breaking this rule. The rule can only produce a diagnostic in the audit view. For more information, please see the https://forge.modelio.org/projects/modelio-usermanual-auditrules-english-410/wiki.html[audit rule list].
+
+
+
+[[performance-considerations]]
+Performance considerations
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The core controls are run synchronously with the changes made in the model thereby possibly slowing down the execution of the changes. This is why core controls have been limited to detecting _dangerous_ situations for the tool.
+
+Audit rules are far more detailed and accurate as they try to control model correctness against UML design rules. This can be costly and this is why audit rules checks are run asynchronously in a separate thread. Furthermore, to reduce computation costs, only the audit rules relevant for the model changes that occurred are fired by Modelio (this is currently done by analysing ‘what’ has been modified in the transaction). The combination of these two approaches ensures a reactive tool to the end-user.
+
+
+
+[[usage]]
+Usage
+~~~~~
+
+The audit service allows for firing either core controls or audit rules checking on a particular element:
+
+* the audit service interface is https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/modelio/audit/IAuditService.html.html[`IAuditService`]
+* the `IAuditService` instance can be obtained from the https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/module/context/IModuleContext.html[`IModuleContext`] of the module via https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/modelio/IModelioServices.html.html[`IModelioServices`]
+
+
+
+[[audit-of-a-model-element]]
+Audit of a model element
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+The *`audit()`* method of https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/modelio/audit/IAuditService.html.html[`IAuditService`] can be called to fire the audit rules on a particular element.
+
+....
+ 1...
+ 2IAuditService auditService = myModule.getModuleContext().getModelioServices().getAuditService();
+ 3...
+ 4// The model element to check
+ 5MObject aModelElement = ...;   
+ 6
+ 7// Audit the model element
+ 8auditService.audit(aModelElement);
+ 9
+10...
+....
+
+The code (line 8) is straightforward: just call the `audit()` method while passing it __aModelElement__, the element to audit.
+
+The `audit()` method will perform the following operations on it:
+
+* Audit _aModelElement_ itself as if all the possible changes have been made on it, ie firing all the applicable rules for this element
+* Audit all the model elements that are owned by _aModelElement_ (ie its children in the explorer)
+* And _proceed recursively!_
+
+Imagine that you are calling the `audit()` method on the project root, then your complete model will be audited for all the defined rules. Be sure that this is what you really need as this task might require a significant amount of time and resources…
+
+Audit diagnostics are displayed in the Audit View of Modelio.
+
+
+
+[[check-a-model-element-core-controls]]
+Check a model element (core controls)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The *`check()`* method of https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/modelio/audit/IAuditService.html.html[`IAuditService`] can be called to fire core controls on a particular element.
+
+....
+ 1...
+ 2IAuditService auditService = myModule.getModuleContext().getModelioServices().getAuditService();
+ 3...
+ 4// The model element to check
+ 5MObject aModelElement = ...;   
+ 6
+ 7// Check the model element
+ 8boolean ok = auditService.check(aModelElement);
+ 9
+10...
+....
+
+The code (line 8) is straightforward: just call the `check()` method while passing it __aModelElement__, the element to control.
+
+The `check()` method will only check _aModelElement_ itself, returning `true` is the check is successful, `false` otherwise. The controls are carried out synchronously.
+
+As core controls are always carried out by Modelio when committing a transaction, rollbacking the transaction in case of failure, calling the check() method outside any transaction will always control a correct model and return `true`. The `check()` method has only interest within a transaction to control the state of the model before committing the transaction.
+
+Usage of `check()` remains seldom in modules, most of the time modules use the `audit()` method.

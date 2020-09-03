@@ -1,0 +1,88 @@
+
+
+[[module-developers-api-guide]]
+Module developer’s API guide
+----------------------------
+
+Modelio v4.0
+
+link:Introduction[Introduction]
+
+
+
+[[model-api]]
+Model API
+~~~~~~~~~
+
+* link:The_module_context[Runtime environment of a module]
+** link:The_module_context#IModuleContext-the-module-context[The module context]
+** link:The_module_context#IModuleContext-the-module-session[The modeling session]
+* link:Model_services[Model services]
+** link:Model_services#Access-and-explore-the-model[access and explore model]
+*** link:Model_services#Access-and-explore-the-model[basic navigation]
+*** link:Model_API_Advanced_navigation[advanced navigation]
+*** link:Accessors_examples[commented examples]
+** link:Model_services#Transactions[transactions]
+** link:Model_services#Creating-and-deleting-model-elements[create/modify/delete model elements]
+** link:Model_services#Listening-to-model-changes[react to model changes (model listener)]
+* link:Metamodel_services[Metamodel services]
+** link:Metamodel_services#Metamodel-API[Metamodel API]
+** link:Metamodel_services#Meta-navigation[meta-navigation]
+
+
+
+[[application-api]]
+Application API
+~~~~~~~~~~~~~~~
+
+* link:Modelio_context_service[Modelio context service] – _Get information about Modelio_
+* link:Project_context_service[Project context service] – _Get information about the project_
+* link:Module_service[Module service] – _Access to the ‘peer’ services of the modules in the project_
+** link:Module_service#Listing-the-modules[List the modules of the project]
+** link:Module_service#Calling-the-peer-services-of-a-module[Call the services provided by a module]
+** link:Module_service#Accessing-a-module-parameters[Manage a module’s configuration (parameters)]
+* link:Model_components_service[Model components service] – _Manage the model components in the project_
+** link:Model_components_service#Listing-the-model-components[List the model components of the project]
+** link:Model_components_service#Deploying-a-model-component[Deploy a model component in the project]
+** link:Model_components_service#Removing-a-model-component[Remove a model component from the project]
+** link:Model_components_service#Packaging-a-model-component[Package a model component defined in the project]
+* link:Audit_services[Audit services] – _Use the Modelio Audit services_
+** link:Audit_services#Audit-of-a-model-element[Audit of a model element]
+** link:Audit_services#Check-a-model-element-core-controls[Check a model element]
+* link:Log_services[Log services] – _Write messages in the Modelio log_
+** link:Log_services#Logging-messages[log a message]
+* link:Script_services[Script services] – _Evaluate Jython scripts or expressions in Modelio_
+** get a Python interpreter to execute a Python script
+
+
+
+[[gui-api]]
+GUI API
+~~~~~~~
+
+* link:Diagram_services[Diagram services] – _manipulating diagrams_
+** link:Diagram_services#Diagrams-ndash-Concepts[Concepts]
+** link:Diagram_services#Diagram-graphics[API Model]
+** link:Diagram_services#Masking-unmasking[Masking unmasking]
+** link:Diagram_services#Changing-the-style-properties[Changing the diagram symbols appearance]
+** link:Diagram_services#Layouting-the-diagram[Layouting the diagram]
+** link:Diagram_services#Code-example[Jython code example]
+* link:Navigation_services[Navigation services] – _manage the current selection in Modelio_
+** link:Navigation_services#Firing-navigation-events[Fire navigation events]
+** link:Navigation_services#Listening-to-navigation-events[React to changes]
+* link:Image_services[Image services] – _get an icon for a model element_
+** link:Image_services#Standard-icon-of-a-model-element[get a model element’s image]
+* link:Picking_services[Picking services] – _graphic completion mecanism_
+** link:Picking_services#Implementing-a-picking-client[be a picking client]
+** link:Picking_services#Implementing-a-picking-provider[be a picking provider]
+* link:Edition_services[Edition services] – _open a simple text editor_
+** link:Edition_services#Open-a-text-editor[Open a text editor]
+** link:Edition_services#React-to-save-and-close-of-an-editor[React to the editor save and close events]
+
+
+
+[[annexes]]
+Annexes
+^^^^^^^
+
+* link:Diagram_style_property_list[Diagram style properties] – All available style properties for diagram elements.

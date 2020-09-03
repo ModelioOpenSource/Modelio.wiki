@@ -1,0 +1,42 @@
+
+
+[[project-context-service]]
+Project context service
+-----------------------
+
+Modelio v4.0
+
+The Project context service can be used to get information about the project opened in Modelio: +
+– the Project context service interface is https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/module/context/project/IProjectStructure.html.html[`IProjectStructure`]. +
+– the `IProjectStructure` instance can be obtained from the https://www.modelio.org/documentation/javadoc-4.1/org/modelio/api/module/context/IModuleContext.html.html[`IModuleContext`] of the module.
+
+Available data is represented by the following diagram:
+
+image:images/Project_context_service_ProjectStructure.png[fig 1]
+
+The following code snippet lists the Project context available data.
+
+....
+ 1IModule myModule = MyModule.getInstance();
+ 2IProjectContext project = myModule.getModuleContext().getProjectStructure();
+ 3
+ 4System.out.println("Current project:");
+ 5System.out.println("  name = " + project.getName());
+ 6System.out.println("  path = " + project.getPath());
+ 7
+ 8// Display the modules of the project
+ 9for (IModuleStructure module : project.getModules() ) {
+10   System.out.printf("  %s %s\n", module.getName(), module.getVersion());
+11}
+12
+13// Display the model fragments
+14for (IFragmentStructure fragment : project.getfragments() ) {
+15   System.out.printf("  %s %s %s\n", fragment.getName(), fragment.getType(), fragment.getRemoteLocation());
+16}
+....
+
+**line 1**: Get the unique instance of our module +
+**line 2**: Get the `IProjectContext` instance from the module context +
+**lines 5,6,10,15**: Use the different accessors to retrieve the information about the project
+
+See link:Log_services#What-about-Systemout-and-Systemerr[System.out limitations]
