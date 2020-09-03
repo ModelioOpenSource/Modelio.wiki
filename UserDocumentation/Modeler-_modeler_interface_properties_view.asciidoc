@@ -1,0 +1,22 @@
+
+
+[[the-properties-view]]
+The Properties view
+-------------------
+
+The *Properties* view is a combined view aggregating the **link:Modeler-_modeler_interface_uml_prop_view[Element]**, *link:Modeler-_modeler_interface_annot_view[Notes & constraints]* and *link:Modeler-_modeler_interface_symbol_view[Symbol]* views.
+
+image:images/Modeler-_modeler_interface_properties_view_propertiesview.png[1]
+
+
+
+[[the-properties-view-1]]
+The Properties view
+
+*Key:*
+
+* **1**. *“Properties”* view tab.
+* **2**. Selected element’s name and metaclass.
+* **3**. “link:Modeler-_modeler_interface_uml_prop_view[Element]” tab.
+* **4**. “link:Modeler-_modeler_interface_annot_view[Notes & constraints]” tab.
+* **5**. “link:Modeler-_modeler_interface_symbol_view[Symbol]” tab.
