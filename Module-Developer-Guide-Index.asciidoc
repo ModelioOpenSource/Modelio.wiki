@@ -5,13 +5,13 @@
 ++++++++++++++++++++++++++++++++++++++++++++
 
 [[what-is-a-module]]
-link:What_is_a_module[What is a Module]?
+*link:What_is_a_module[What is a Module]?*
 +++++++++++++++++++++++++++++++++++++++++++++
 
 
 
 [[module-or-macro]]
-link:Module_or_macro[Module or Macro] ?
+*link:Module_or_macro[Module or Macro] ?*
 ++++++++++++++++++++++++++++++++++++++++++++
 
 * link:Module_or_macro#-What-is-a-macro-[What is a macro ?]
