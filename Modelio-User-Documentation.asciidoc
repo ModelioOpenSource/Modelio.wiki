@@ -1,11 +1,4 @@
 
-
-[[modelio-modeler]]
-Modelio Modeler
----------------
-
-
-
 [[modelio-modeler-interface]]
 Modelio Modeler interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~
