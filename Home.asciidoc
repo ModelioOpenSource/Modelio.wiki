@@ -1,5 +1,12 @@
+image:images/logo-modelio-v4.png[Modelio]
 
-*link:Modelio-User-Documentation[User Documentation]*
+Welcome to the Modelio documentation
 
-*link:Module-Developer-Guide-Index[Module Developer Guide]*
+You can browse through the Modeler End User manuals and some modules end user manuals by Modelio version.
+To go further with Modelio, you can use Jython scripts to make some automated tasks or develop your own modules using Java language to extend the Modelio tool. In both cases, Modelio offers a rich API for development purpose. Access the Modelio developer API and development guides.
+You can also join our https://www.modelio.org/forum.html[community forum] if you need help using our UML/BPMN modeling tool or developing your own scripts or modules.
+
+*link:Modelio-User-Documentation[Modeler End User Documentation]* : This user manual will tell you everything you need to know about Modelio Modeler, its features, its tools and its interface.
+
+*link:Module-Developer-Guide-Index[Module Developer Guide]* : This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial. 
 
