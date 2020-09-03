@@ -4,7 +4,7 @@
 The main window
 ---------------
 
-image:images/Modeler-_modeler_interface_main_window_MainWindowPuces.png[2]
+image:images/Modeler-_modeler_interface_main_window_MainWindowPuces.png
 
 
 
