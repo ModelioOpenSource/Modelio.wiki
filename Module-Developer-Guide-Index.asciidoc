@@ -1,6 +1,9 @@
+image:images/logo-modelio-v4.png[Modelio]
+
+
 [[about-this-guide]]
-About this guide
-----------------
+About the Module Developer Guide
+--------------------------------
 
 This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial. It goes into detail down to code level when required and when there is a real added value in these details, and remains more general in well known and explored domains.After reading this document, the reader should be able to create, package and deploy its own modules or modify existing modules, with a clear view of mechanisms and their implementation in Modelio.
 
