@@ -2,4 +2,4 @@ Welcome to the Modelio wiki!
 
 
 
-**link:UserDocumentation/User Documentation[User Documentation]**
+link:UserDocumentation/User Documentation[User Documentation]*
