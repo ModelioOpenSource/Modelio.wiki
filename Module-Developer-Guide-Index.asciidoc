@@ -51,11 +51,7 @@ link:Module_project_development_structure[Module project development structure]
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * link:Module_project_development_structure#-Maven-development-structure[Maven development structure]
-
-
-
-[[sample-module-design-example-of-junit-module]]
-link:Junit_module_design[Sample module design (Example of Junit module)]
+* link:Junit_module_design[Sample module design (Example of Junit module)]
 
 
 
