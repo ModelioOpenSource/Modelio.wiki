@@ -12,7 +12,7 @@ You can also join our https://www.modelio.org/forum.html[community forum] if you
 
 *link:Quick-Start-Guide[Quick Start Guide]* : This guide provides you with the essential information allowing you to start using Modelio.
 
-*link:Modelio-User-Documentation[Modelio End User Documentation]* : This user manual will tell you everything you need to know about Modelio Modeler, its features, its tools and its interface.
+*link:Modelio-User-Documentation[End User Documentation]* : This user manual will tell you everything you need to know about Modelio Modeler, its features, its tools and its interface.
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]* : This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial. 
 
