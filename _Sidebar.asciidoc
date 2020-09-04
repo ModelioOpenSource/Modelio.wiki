@@ -29,7 +29,7 @@ link:Unmasking-shortcuts-in-diagrams[Unmasking shortcuts in diagrams]
 
 link:Creation-shortcuts-in-diagrams[Creation shortcuts in diagrams]
 
-link:Diagrams-specificities[Appendix 3 Diagrams specificities]
+link:Diagrams-specificities[Diagrams specificities]
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]* 
 
