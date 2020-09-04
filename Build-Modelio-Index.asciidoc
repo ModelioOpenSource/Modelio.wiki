@@ -26,6 +26,6 @@ Build procedure
 
 Follow the steps described below in the indicated order. Use the links to read each step full details.
 
-* link:Get_modelio_sources[Get modelio3 sources]
+
 * link:Compile_modelio[Compile the Modelio plugins]
 * link:Package_modelio[Package the Modelio application]
