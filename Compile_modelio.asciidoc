@@ -49,4 +49,4 @@ You can test Modelio by running it into Eclipse.
 
 image:images/Compile_modelio_launch_modelio.png[fig 1]
 
-[link:Package_modelio[Package the Modelio application >>]]
+link:Package_modelio[Package the Modelio application >>]
