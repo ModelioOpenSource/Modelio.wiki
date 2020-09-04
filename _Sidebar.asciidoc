@@ -3,6 +3,7 @@
 
 *link:Modelio-User-Documentation[End User Documentation]*
 link:Modelio-Modeler-interface[Modelio Modeler interface]
+link: Managing-your-Modelio-projects[ Managing your Modelio projects]
 
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]* 
