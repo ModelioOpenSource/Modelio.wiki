@@ -1,0 +1,34 @@
+Unmasking shortcuts in diagrams
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* *link:Modeler-_modeler_shortcuts_actors[Unmasking shortcuts on actors]*
+* *link:Modeler-_modeler_shortcuts_artifacts[Unmasking shortcuts on artifacts]*
+* *link:Modeler-_modeler_shortcuts_attributes[Unmasking shortcuts on attributes]*
+* *link:Modeler-_modeler_shortcuts_bindable_instances[Unmasking shortcuts on parts]*
+* *link:Modeler-_modeler_shortcuts_bindings[Unmasking shortcuts on bindings]*
+* *link:Modeler-_modeler_shortcuts_classes[Unmasking shortcuts on classes]*
+* *link:Modeler-_modeler_shortcuts_collaborations[Unmasking shortcuts on collaborations]*
+* *link:Modeler-_modeler_shortcuts_collaboration_uses[Unmasking shortcuts on collaboration uses]*
+* *link:Modeler-_modeler_shortcuts_components[Unmasking shortcuts on components]*
+* *link:Modeler-_modeler_shortcuts_dataflows[Unmasking shortcuts on information flows]*
+* *link:Modeler-_modeler_shortcuts_datatypes[Unmasking shortcuts on datatypes]*
+* *link:Modeler-_modeler_shortcuts_enumerations[Unmasking shortcuts on enumerations]*
+* *link:Modeler-_modeler_shortcuts_instances[Unmasking shortcuts on instances]*
+* *link:Modeler-_modeler_shortcuts_interfaces[Unmasking shortcuts on interfaces]*
+* *link:Modeler-_modeler_shortcuts_nodes[Unmasking shortcuts on nodes]*
+* *link:Modeler-_modeler_shortcuts_operations[Unmasking shortcuts on operations]*
+* *link:Modeler-_modeler_shortcuts_packages[Unmasking shortcuts on packages]*
+* *link:Modeler-_modeler_shortcuts_ports[Unmasking shortcuts on ports]*
+* *link:Modeler-_modeler_shortcuts_signals[Unmasking shortcuts on signals]*
+
+Creation shortcuts in diagrams
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* *link:Modeler-_modeler_shortcuts_activity_diagram[Creation shortcuts in Activity diagrams]*
+* *link:Modeler-_modeler_shortcuts_class_diagram[Creation shortcuts in Class diagrams]*
+* *link:Modeler-_modeler_shortcuts_communication_diagram[Creation shortcuts in Communication diagrams]*
+* *link:Modeler-_modeler_shortcuts_composite_structure_diagram[Creation shortcuts in Composite Structure diagrams]*
+* *link:Modeler-_modeler_shortcuts_deployment_diagram[Creation shortcuts in Deployment diagrams]*
+* *link:Modeler-_modeler_shortcuts_object_diagram[Creation shortcuts in Object diagrams]*
+* *link:Modeler-_modeler_shortcuts_state_diagram[Creation shortcuts in State diagrams]*
+* *link:Modeler-_modeler_shortcuts_usecase_diagram[Creation shortcuts in Use Case diagrams]*
