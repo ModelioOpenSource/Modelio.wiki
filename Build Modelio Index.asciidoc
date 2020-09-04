@@ -1,0 +1,31 @@
+
+
+[[building-modelio]]
+Building modelio
+----------------
+
+Modelio is an RCP application, built from a bunch of Eclipse plugins. You find the Modelio sources archive http://forge.modelio.org/projects/modelio3-development-app/files[here].
+
+
+
+[[required-tools-and-libraries]]
+Required Tools and Libraries
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* *Java compiler*
+** http://download.eclipse.org/eclipse/downloads/[Eclipse 4.8]
+** http://maven.apache.org/download.cgi[Maven 3]
+* *Java libraries*
+** http://www.oracle.com/technetwork/java/javase/downloads/index.html[JDK 1.8]
+
+
+
+[[build-procedure]]
+Build procedure
+^^^^^^^^^^^^^^^
+
+Follow the steps described below in the indicated order. Use the links to read each step full details.
+
+* link:Get_modelio_sources[Get modelio3 sources]
+* link:Compile_modelio[Compile the Modelio plugins]
+* link:Package_modelio[Package the Modelio application]
