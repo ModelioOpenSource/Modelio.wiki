@@ -1,0 +1,4 @@
+* *link:Modeler-_modeler_modelio_settings_modules_catalog[Modules catalog]*
+* *link:Modeler-_modeler_modelio_settings_macros_catalog[Macros catalog]*
+* *link:Modeler-_modeler_modelio_settings_preferences[Preferences]*
+* *link:Modeler-_modeler_modelio_settings_diagram_styles[Diagrams styles]*
