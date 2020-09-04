@@ -14,6 +14,6 @@ You can also join our https://www.modelio.org/forum.html[community forum] if you
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]* : This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial. 
 
-
+*link:Build-Modelio-Index[Building Modelio from Source]* : This guide explains how build the Modelio application form provided sources
 
 
