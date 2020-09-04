@@ -94,6 +94,7 @@ Note: By default, the wizard shows the applicable diagrams for the selected mode
 **Create elements in the diagram**
 
 To create elements in your diagram, you can either use the left hand side palette, or drag&drop existing elements from the UML explorer.
+
 [![Diagrams](images/diagram-drag-drop.jpg)] 
 
 
