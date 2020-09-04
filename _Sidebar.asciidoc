@@ -31,4 +31,18 @@ link:Diagrams-specificities[Diagrams specificities]
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]* 
 
+link:What_is_a_module[What is a Module ?]
+
+link:Module_or_macro[Module or Macro ?]
+
+link:Modelio_projects_concepts[Modelio project concepts]
+
+link:Module_concepts[Module concepts]
+
+link:Module_project_development_structure[Module project development structure]
+
+link:Module-Development-Tutorial[Module development tutorial]
+
+link:Debugging_the_module_with_eclipse[Debugging the module with Eclipse]
+
 *link:Build-Modelio-Index[Building Modelio from Source]*
