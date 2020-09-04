@@ -25,9 +25,7 @@ link:MDA-services[MDA services]
 
 link:Handy-tools[Handy tools]
 
-link:Unmasking-shortcuts-in-diagrams[Unmasking shortcuts in diagrams]
-
-link:Creation-shortcuts-in-diagrams[Creation shortcuts in diagrams]
+link:Diagrams-shortcuts[Diagrams shortcuts]
 
 link:Diagrams-specificities[Diagrams specificities]
 
