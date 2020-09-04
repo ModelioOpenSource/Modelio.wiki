@@ -2,6 +2,8 @@
 *link:Quick-Start-Guide[Quick Start Guide]* 
 
 *link:Modelio-User-Documentation[End User Documentation]*
+* link:Modelio-Modeler-interface[Modelio Modeler interface]
+
 
 *link:Module-Developer-Guide-Index[Module Developer Guide]* 
 
