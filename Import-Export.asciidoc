@@ -1,0 +1,10 @@
+
+* *link:Modeler-_modeler_managing_projects_importing_elements[Import from Modelio projects]*
+* *link:Xmi_intro[Import/export XMI]*
+** *link:Xmi_gloss[Glossary]*
+** *link:Xmi_importing[Importing a model in XMI format]*
+** *link:Xmi_exporting[Exporting a model in XMI format]*
+** *link:Xmi_importing_profile[Importing a profile in XMI format]*
+** *link:Xmi_exporting_profile[Exporting a profile in XMI format]*
+** *link:Xmi_config[Modelio XMI Import/Export options]*
+** *link:Xmi_coverage[Coverage of UML2]*
