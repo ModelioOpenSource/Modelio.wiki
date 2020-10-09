@@ -1,38 +1,29 @@
 image:images/logo-modelio-v4.png[Modelio]
 
+== About the Module Developer Guide
 
-[[about-this-guide]]
-About the Module Developer Guide
---------------------------------
-
-This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial. It goes into detail down to code level when required and when there is a real added value in these details, and remains more general in well known and explored domains.After reading this document, the reader should be able to create, package and deploy its own modules or modify existing modules, with a clear view of mechanisms and their implementation in Modelio.
+This guide explains how to develop modules for Modelio.Concretely, this guide presents a simplified real case study and a tutorial.
+It goes into detail down to code level when required and when there is a real added value in these details, and remains more general
+in well known and explored domains. After reading this document, the reader should be able to create, package and deploy its own modules
+or modify existing modules, with a clear view of mechanisms and their implementation in Modelio.
 
 Beside the big picture this guide provides, the detailed information about the Modelio API can be found here :
 
 * link:Module_project_development_structure[Module Reference Guide]: detailed description of directory structure and the files required to build a module as well as the documentation of XML files
-* link:Modelio-API[Modelio MDA API] : presentation of the Modelio Java API, the transaction mechanism, the principle of model navigation and element creation.
-* https://www.modelio.org/documentation/javadoc-4.0/index.html.html[Modelio MDA API JavaDoc] : the detailed description of the Java API
-* https://www.modelio.org/documentation/metamodel-4.0/sitemap.html.html[Modelio metamodel user guide] : detailed description of the Modelio metamodel.
+* link:Modelio-API[Modelio MDA API]: presentation of the Modelio Java API, the transaction mechanism, the principle of model navigation and element creation.
+* link:https://www.modelio.org/documentation/javadoc-4.0/index.html[Modelio MDA API JavaDoc]: the detailed description of the Java API
+* link:https://www.modelio.org/documentation/metamodel-4.0/sitemap.html[Modelio metamodel user guide]: detailed description of the Modelio metamodel.
 
-[[Module-Developer-Guide]]
-Module Developer Guide
-----------------------
 
-[[what-is-a-module]]
-*link:What_is_a_module[What is a Module ?]*
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+== Module Developer Guide
 
-[[module-or-macro]]
-*link:Module_or_macro[Module or Macro ?]*
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:What_is_a_module[*What is a Module ?*]
 
-[[modelio-project-concepts]]
-link:Modelio_projects_concepts[Modelio project concepts]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:Module_or_macro[*Module or Macro ?*]
 
-[[module-concepts]]
-link:Module_concepts[Module concepts]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:Modelio_projects_concepts[*Modelio project concepts*]
+
+link:Module_concepts[*Module concepts*] ::
 
 * link:Module_concepts#-Identifier[Identifier]
 * link:Module_concepts#-Module[Module]
@@ -48,20 +39,13 @@ link:Module_concepts[Module concepts]
 * link:Module_concepts#-Peers-services[Peers services]
 
 
-
-[[module-project-development-structure]]
-link:Module_project_development_structure[Module project development structure]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:Module_project_development_structure[*Module project development structure*] ::
 
 * link:Module_project_development_structure#-Maven-development-structure[Maven development structure]
 * link:Junit_module_design[Sample module design (Example of Junit module)]
 
 
-
-
-[[module-development-tutorial]]
-link:Module-Development-Tutorial[Module development tutorial]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:Module-Development-Tutorial[*Module development tutorial*] ::
 
 * link:Junit_dev_setting_up_dev_env[Setting up the Development Environment]
 * link:Junit_dev_basics[Creating the module – basics]
@@ -95,10 +79,7 @@ link:Module-Development-Tutorial[Module development tutorial]
 * link:Junit_dev_updating_version[Updating the version]
 
 
-
-[[debugging-the-module-with-eclipse]]
-link:Debugging_the_module_with_eclipse[Debugging the module with Eclipse]
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+link:Debugging_the_module_with_eclipse[Debugging the module with Eclipse] ::
 
 * link:Debugging_the_module_with_eclipse#-Creating-the-JRE-configuration[Creating the JRE configuration]
 * link:Debugging_the_module_with_eclipse#-Creating-the-target-configuration[Creating the target configuration]
