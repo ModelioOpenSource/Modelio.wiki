@@ -12,7 +12,7 @@ A Module is a set of Java, XML and resource files preferably organized in an Ecl
 Maven development structure
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-A Maven Archetype for module developement project is available in the https://repository.modelio.org/archetype-catalog.xml.html[modelio public repository].
+A Maven Archetype for module developement project is available in the https://repository.modelio.org/archetype-catalog.xml[modelio public repository].
 
 ....
           https://repository.modelio.org
