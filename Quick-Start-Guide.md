@@ -17,7 +17,7 @@ Steps:
 General User Interface
 ----------------------
 
-[![Interface](images/general-user-interface.jpg)] 
+![Interface](images/general-user-interface.jpg)
 
 Key:
 
