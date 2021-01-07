@@ -29,7 +29,7 @@ Key:
 6. Symbol view
 
 
-[![Toolbar](images/gui-main-toolbar.jpg)] 
+![Toolbar](images/gui-main-toolbar.jpg)
 
 Key:
 
@@ -47,7 +47,7 @@ Creating elements
 
 **From the diagram view**
 
-[![Element Creation](images/create-element-diagram.jpg)] 
+![Element Creation](images/create-element-diagram.jpg) 
 
 Key:
 
@@ -59,7 +59,7 @@ Key:
 
 To create your first element, right-click on the root package and then on 'Create element'. Choose the kind of UML/BPMN element you want to create:
 
-[![Element Creation](images/create-element-uml-explorer.jpg)] 
+![Element Creation](images/create-element-uml-explorer.jpg)
 
 
 **Sibling creation**
@@ -77,7 +77,7 @@ Creating diagrams
 ** Diagram creation**
 Click on the Diagram and matrix creation wizard icon in the main toolbar:
 
-[![Diagrams](images/diagram-creation-wizard.jpg)] 
+![Diagrams](images/diagram-creation-wizard.jpg)
 
 Steps:
 
@@ -95,21 +95,21 @@ Note: By default, the wizard shows the applicable diagrams for the selected mode
 
 To create elements in your diagram, you can either use the left hand side palette, or drag&drop existing elements from the UML explorer.
 
-[![Diagrams](images/diagram-drag-drop.jpg)] 
+![Diagrams](images/diagram-drag-drop.jpg) 
 
 
 **Modify the graphic options**
 
 You can change the objects' graphic properties or the diagram's properties itself. The symbol view offers several options to change the graphic properties: color, font, line background, ...
 
-[![Diagrams](images/diagram-symbol.jpg)] 
+![Diagrams](images/diagram-symbol.jpg)
 
 Key:
 
 1. Change the options in the Symbol view
 
 **Change objects' graphic properties**
-[![Diagrams](images/diagram-object-properties.jpg)] 
+![Diagrams](images/diagram-object-properties.jpg)
 
 Key:
 
