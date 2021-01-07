@@ -4,7 +4,7 @@ Creating a project
 First you have to start Modelio by double-clicking on the Modelio shortcut.
 Once Modelio is started, go to 'File / Create a project...' or click on the [![New Project](README/new-project-button.png)] button. This will open a Project Creation dialog box:
 
-[![Project Creation](images/create-a-project.jpg)] 
+![Project Creation](images/create-a-project.jpg)
 
 Steps:
 
