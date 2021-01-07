@@ -46,14 +46,14 @@ Because Modelio provides its own copy of a standard JRE, it is recommended to us
 
 Open the preferences window (Window –> Preferences)
 
-image:images/Debugging_the_module_with_eclipse_window_preferences_installed_jre_definition.png[image]
+image::images/Debugging_the_module_with_eclipse_window_preferences_installed_jre_definition.png[image]
 
 1.  Select Java / Installed JREs
 2.  Click on the Add… button and choose the Standard JVM
 3.  Enter the path of Modelio JRE directory. All the required fields will be automatically filled in by Eclipse.
 4.  Give a name for the JRE Definition (for example: Modelio)
 5.  Click on the Finish button, select the new JRE definition as the active one. +
-image:images/Debugging_the_module_with_eclipse_window_preference_installed_jres_active.png[image]
+[image]:images/Debugging_the_module_with_eclipse_window_preference_installed_jres_active.png[image]
 
 
 
@@ -80,7 +80,7 @@ Creating and configuration the debug configuration
 Now that the target configuration is defined and activated, prior to run Modelio within Eclipse we should create a debug configuration.
 
 * Creation +
-image:images/Debugging_the_module_with_eclipse_debug_configuration_new.png[image]
+image::images/Debugging_the_module_with_eclipse_debug_configuration_new.png[image]
 ** Select the menu Run –> Debug Configurations…
 ** Create a new Eclipse Application
 * Configuration +
@@ -89,7 +89,7 @@ image:images/Debugging_the_module_with_eclipse_debug_configuration_parametres.pn
 2.  Check that the Runtime JRE field is set to Modelio JRE (2)
 3.  Fill in the Bootstrap entries field with the installation directory of Modelio (3)
 +
-image:images/Debugging_the_module_with_eclipse_debug_configuration_arguments.png[image]
+image::images/Debugging_the_module_with_eclipse_debug_configuration_arguments.png[image]
 1.  Select the Arguments tab
 2.  Fill in the Other field in Working directory frame with the installation directory of Modelio
 3.  Click on Apply button
