@@ -28,7 +28,7 @@ public class TestModelUpdater extends DefaultModelVisitor {
 
     @Override
     public Object visitPackage(Package obj) {
-        List toDelete = new ArrayList<>();
+        List<Class> toDelete = new ArrayList<>();
         
         for (Class c : obj.getOwnedElement(Class.class)) {
             // Check all owned test cases
