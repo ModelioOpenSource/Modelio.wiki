@@ -84,7 +84,7 @@ Creating and configuration the debug configuration
 Now that the target configuration is defined and activated, prior to run Modelio within Eclipse we should create a debug configuration.
 
 * Creation +
-image::images/Debugging_the_module_with_eclipse_debug_configuration_new.png[image]
+image::images/Debugging_the_module_with_eclipse_debug_configuration_new.png[image] +
 ** Select the menu Run –> Debug Configurations…
 ** Create a new Eclipse Application
 * Configuration +
