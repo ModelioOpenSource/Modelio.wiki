@@ -38,9 +38,9 @@ The following rules should be strictly enforced, otherwise models can be lost:
 To generate an identifier, launch the following command in Modelio’s script view:
 
 ....
-1newElement = modelingSession.getModel().createClass()
-2print newElement.getUuid()
-3newElement.delete()
+1 newElement = modelingSession.getModel().createClass()
+2 print newElement.getUuid()
+3 newElement.delete()
 ....
 
 
