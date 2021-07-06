@@ -65,14 +65,20 @@ Modelio is RCP based so a specific target configuration is required to debug Mod
 
 image:images/Debugging_the_module_with_eclipse_window_preference_targetplatform_add.png[image] +
 1. Open the preferences window (Window –> Preferences) and select Plug-in Development / Target Plateform (if this entry is not available, it means that PDE should be installed) 
+
 2. Click on the “Add…” button +
+
 3. Select “Nothing: start with an empty target definition” then “Next>” button 
+
 4. On the new dialog, fill in the name with Modelio for example. 
+
 5. Then in the Locations tab, select “Add…” button, then Directory, then select the root directory where Modelio is installed. Then Eclipse automatically adds all the Modelio plug-ins. +
+
 6. Select Finish button + 
 image:images/Debugging_the_module_with_eclipse_edit_target_definition_select.png[image] +  
 1. Select the new target definition as the active one. +
-2. Click an Apply button 
+2. Click an Apply button
+ 
 3. Then click on OK button and we are done with the target configuration for Modelio.
 
 
@@ -84,7 +90,7 @@ Creating and configuration the debug configuration
 Now that the target configuration is defined and activated, prior to run Modelio within Eclipse we should create a debug configuration.
 
 * Creation +
-image::images/Debugging_the_module_with_eclipse_debug_configuration_new.png[image] +
+image:images/Debugging_the_module_with_eclipse_debug_configuration_new.png[image] +
 ** Select the menu Run –> Debug Configurations…
 ** Create a new Eclipse Application
 * Configuration +
