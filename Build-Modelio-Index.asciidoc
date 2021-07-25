@@ -4,8 +4,9 @@
 Building modelio
 ----------------
 
-Modelio is an RCP application, built from a bunch of Eclipse plugins. You find the Modelio sources archive http://forge.modelio.org/projects/modelio3-development-app/files[here].
-
+Modelio is an RCP application, built from a bunch of Eclipse plugins. 
+You find the Modelio sources https://github.com/ModelioOpenSource/Modelio[here].
+http://forge.modelio.org/projects/modelio3-development-app/files[The old Modelio sources version archive]
 
 
 [[required-tools-and-libraries]]
