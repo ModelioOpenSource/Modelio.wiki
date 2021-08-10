@@ -10,7 +10,7 @@ Package the Modelio application
 Produce a Modelio distribution
 ++++++++++++++++++++++++++++++
 
-To package the Modelio application, you must use the maven 3 tool.
+To package the Modelio application, you must use the https://archive.apache.org/dist/maven/maven-3/3.6.0/binaries[maven 3.6.0] tool.
 
 1.  Go to modelio_source workspace directory
 2.  Enter into ‘AGGREGATOR’ directory
