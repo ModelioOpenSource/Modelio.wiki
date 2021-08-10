@@ -15,7 +15,7 @@ Required Tools and Libraries
 
 * *Java compiler*
 ** http://download.eclipse.org/eclipse/downloads/[Eclipse 4.8]
-** http://maven.apache.org/download.cgi[Maven 3]
+** https://archive.apache.org/dist/maven/maven-3/3.6.0/binaries[Maven 3.6.0]
 * *Java libraries*
 ** http://www.oracle.com/technetwork/java/javase/downloads/index.html[JDK 1.8]
 
