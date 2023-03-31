@@ -6,7 +6,7 @@ link:https://github.com/ModelioOpenSource/Modelio/wiki[*Modelio 5.3.1 Download*]
 == Key Features
 *ArchiMate 3.2 Support :*  Modelio supports the latest version of the ArchiMate standard. This new iteration of the standard proposes an evolution in the relationships between ArchiMate elements and a standardization of element representation modes. 
 
-image:images/release5-3-1-c.gif[ArchiMate 3.2]
+image:images/release5-3-1-c.png[ArchiMate 3.2]
 
 *Easily reuse existing elements in new diagrams :* The new model element creation mode is available in all diagrams and formalisms. It allows the reuse of existing concepts by a targeted search among elements of the same type andunmasking the selected element instead of creating a new concept.  This function is simply activated by pressing the "CTRL" key when creating an element. It offers a search window allowing you to select an existing element or to create a new one.
 
