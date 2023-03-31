@@ -18,4 +18,8 @@ You can also join our https://www.modelio.org/forum.html[community forum] if you
 
 *link:Build-Modelio-Index[Building Modelio from Source]* : This guide explains how build the Modelio application form provided sources
 
+Releases Patch Notes
+--------------------
+* *link:Release-531[Modelio 5.3.1]*
+
 
