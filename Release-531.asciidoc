@@ -1,7 +1,7 @@
 = Modelio 5.3.1 Release
 
 We are pleased to announce the release of Modelio 5.3.1. 
-link:https://github.com/ModelioOpenSource/Modelio/wiki[*Modelio 5.3.1 Download*]
+link:https://github.com/ModelioOpenSource/Modelio/releases/tag/v5.3.1[*Modelio 5.3.1 Download*]
 
 == Key Features
 *ArchiMate 3.2 Support :*  Modelio supports the latest version of the ArchiMate standard. This new iteration of the standard proposes an evolution in the relationships between ArchiMate elements and a standardization of element representation modes. 
