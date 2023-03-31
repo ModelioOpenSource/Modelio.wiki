@@ -43,11 +43,9 @@ image:images/release5-3-1-d.png[Customize your diagrams with new documentation e
 * When creating a model element in a diagram, it is now possible to edit its name directly.
 * A new command allows you to select all the elements of the same type in a diagram. It is accessible from the context menu and the diagram toolbar.
 * The link anchor system for all diagrams allows relationships to be aligned on the diagram grid. This improves the presentation of your diagrams.
-* Checking for Modelio updates is no longer imposed at Modelio startup. It is now run on the user's initiative using the "Help Check for updates..." command. 
 * Jython macros can now be run from the diagram context menu.
 * The Search function is simply accessible via the keyboard shortcut <CTRL>+F
 * Diagrams: Improved behavior when moving an element with a "U" link to another element.
 * Diagrams: It is now possible to precisely move the guards of Sequence Flows.
 * The icon for exporting diagrams to Image format is now different from the icon for saving a project in order to avoid confusion between the two functions.
-* Improved management of timeouts related to the user authentication system and the license management system.
 * Floating descriptions that appear when the mouse is moved over the tab of a diagram are now displayed correctly when they are in HTML format.
