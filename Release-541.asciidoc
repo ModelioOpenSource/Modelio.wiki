@@ -17,6 +17,7 @@ Iconographic representation has been updated to comply with ArchiMate 3.2 standa
 
 image:images/release5-4-1-c.png[Archimate]�
 
+=== Minor Chages
 * *BPMN Process:* In BPMN diagrams, it is now possible to associate a Lane with an ArchiMate Business Collaboration.�
 
 * *Attribute in UML Class Diagram:* By default, UML class attributes are now visible when unmasking and creating classes in diagrams.
