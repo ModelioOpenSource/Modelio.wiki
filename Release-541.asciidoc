@@ -1,16 +1,16 @@
 = Modelio 5.4 Release
 
-== Key Features
+== Key New Features
 
-* *Diagram Thumbnail :* The interface for including a diagram thumbnail in another diagram has been improved, and now features search functionality and context information to differentiate between two diagrams with the same name.
+*Diagram Thumbnail :* The interface for including a diagram thumbnail in another diagram has been improved, and now features search functionality and context information to differentiate between two diagrams with the same name.
 
 image:images/release5-4-1-a.png[Diagram Thumbnail]
 
-* *Traceability In Diagrams :* New feature that allows you to unmask all elements linked to elements already present in a diagram. 
+*Traceability In Diagrams :* New feature that allows you to unmask all elements linked to elements already present in a diagram. 
 
 image:images/release5-4-1-b.png[Traceability In Diagrams]
 
-* *Archimate 3.2 Support:* Iconographic representation has been updated to comply with ArchiMate 3.2 standard : Communication Network, Device, Distribution Network, Equipment, Facility.
+*Archimate 3.2 Support:* Iconographic representation has been updated to comply with ArchiMate 3.2 standard : Communication Network, Device, Distribution Network, Equipment, Facility.
 
 image:images/release5-4-1-c.png[Archimate]�
 
