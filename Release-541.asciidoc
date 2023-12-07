@@ -1,12 +1,6 @@
 = Modelio 5.4 Release
 
-We are pleased to announce the release of Modelio 5.4. 
-
-link:https://github.com/ModelioOpenSource/Modelio/releases/tag/v5.4.1[*Modelio 5.4 Download*]
-
 == Key Features
-
-
 
 * *Diagram Thumbnail :* The interface for including a diagram thumbnail in another diagram has been improved, and now features search functionality and context information to differentiate between two diagrams with the same name.
 
