@@ -1,0 +1,140 @@
+# Modelio Release Notes
+
+## New Features and Improvements
+
+### A far more powerful search to explore your models ##
+
+The large-scale arrival of business stakeholders in the use of models and documentation brings two new needs: going further in the search for information, and building queries easily.
+
+For those familiar with Jython or Java, it is already possible to rely on the Jython interpreter or the Java API to build advanced queries. But this method is reserved for a limited number of more technical users.
+
+You asked us for a query tool that is simpler, more powerful, and requires no prior technical knowledge. We are pleased to introduce the new query tool designed specifically for exploring models, paired with an intuitive graphical editor that radically transforms the user experience. You can now visually build powerful searches, without writing any code, and obtain precise results in moments.
+
+- **Advanced, highly targeted searches:** query your model by element type, name, and properties, and freely combine your criteria to instantly retrieve the relevant information.
+- **Filters on the relationships between elements:** explore the dependencies and connections within your architecture.
+- **Integrated graphical editor:** build your queries with step-by-step guidance, fully autonomously and simply. No query-language skills are required: the power of advanced search is finally accessible to everyone.
+
+![Model query tool](images/62_image1.png)
+
+For example, the list of applications in production on the SERVPAR server in Paris, or the list of tasks performed by an actor in the processes in production: with this new release, Modelio moves to a new level for running such queries.
+
+This step paves the way for the arrival, in the next version of Modelio, of natural-language queries powered by AI: *"Modelio, give me the servers that are not using the latest version of Red Hat and the list of applications that are in production on those servers."* Your natural-language query will be reformulated within this tool so that you can review it and keep it to replay later if needed.
+
+### Automatic Diagram Layout
+
+We now offer an initial version of automatic diagram layout, which reorganizes graphical elements according to business recommendations.
+
+For each type of diagram, specific algorithms are now available to optimally organize your graphical elements.
+
+You can also take advantage of partial automatic layout: it applies to a selected subset of elements, modifying only their arrangement without affecting others.
+
+![Automatic diagram layout](images/61_image2.png)
+
+Multiple algorithms are available, such as tree layout, crossing minimization or removing overlaps between elements for a clearer and more structured result.
+
+And to go further, all these layout features are now accessible to your extensions through the module API, providing more automation and integration for your projects (creating diagrams after an import or script, automatic masking/unmasking of upstream and downstream links, etc.).
+
+#### More Flexible and Compliant ArchiMate Modeling
+
+Modelio now makes it easier to transform an ArchiMate element from one type to another while preserving its position in the diagrams. Links are automatically adapted to remain compliant with the ArchiMate standard, which greatly simplifies restructuring your models.
+
+![ArchiMate element transformation](images/61_image3.png)
+
+![ArchiMate graphical representation](images/61_image4.png)
+
+The graphical representation of ArchiMate elements has also been updated to ensure better compatibility with the standard and allow imports from third-party tools without graphical modifications. Element names now appear on the same line as their icons.
+
+Finally, links that appear multiple times in the same ArchiMate diagram are now all displayed upon import or unmasking, ensuring a faithful and clear visualization of your ArchiMate models.
+
+### Links Editor Improvements
+
+![Links editor improvements](images/60_image1.png)
+
+#### Diagram Enhancements
+
+Regarding diagrams, graphical options being important, the opening panel is now much more visible in this version.
+
+To make it easier to search for elements to unmask in diagrams when creating elements with the "Ctrl" key, the search is no longer case-sensitive and the first matching element is automatically selected.
+
+The incoming/outgoing links unmasking dialog also displays the link name, not just its source or destination. This allows you to find the relevant links more quickly.
+
+![Diagram enhancements](images/60_image2.png)
+
+## Bug Fixes
+
+### Modelio 6.2
+
+- ArchiMate: on an object, outgoing relations can now be sorted.
+- The organization of views and perspectives is now saved per project.
+- Diagrams: it is now possible to fix the anchor grid step independently from the modeling grid step.
+- HTML Notes Editor: many fixes to the HTML document notes editor. Support for new styles.
+
+### Modelio 6.1.2
+
+- It is now possible to copy text from read-only notes.
+- The HTML notes editor is now only editable after clicking on it.
+- The HTML notes editor now occupies all available space.
+- It is no longer possible to enter text in read-only notes.
+- Improved performance of collaborative work ("Update", "Deliver" and "Restore").
+- It is now possible to transform ArchiMate elements into other ArchiMate elements.
+- Fixed an issue with editing HTML description notes on Linux.
+- Fixed an issue with the Gradient graphical property on free drawings.
+- Fixed an issue with the display of certain labels in diagrams and the links editor.
+- Fixed an issue preventing links with hidden stereotypes from appearing in the links editor.
+- Various fixes on BPMN activity lane deletion.
+- Various fixes in XMI import/export.
+- Improved automatic layout in diagrams.
+
+### Modelio 6.1.1
+
+- Fixed an issue that could lead to the loss of an element after undoing its deletion before closing/reopening a project.
+- Fixed an issue with ArchiMate import into the same project that generated the export file.
+- Fixed an "IndexOutOfBoundsException" error that could occur when using the Undo function on certain nested elements in diagrams.
+- Fixed a focus loss issue that could occur when editing HTML description notes.
+- Fixes and improvements in the display of element frames in zoomed diagrams (visually missing lines).
+- Fixed an issue with the deletion of BPMN ghost links.
+- Improved performance of the group work lock command on large models when fewer than 20 elements are already locked by other users.
+- Minor improvements and fixes in Modelio Studio.
+- Beta: New automatic layout feature in diagrams.
+
+### Modelio 6.1.0
+
+- Various fixes on BPMN diagrams.
+- Various fixes in the "Unmask links" feature.
+- Various fixes and improvements in the Teamwork feature.
+- Fixed abnormal display that could happen when using several screens.
+
+
+### Modelio 6.0.1
+
+- Improved Teamwork performance and log reports.
+- Fixed issue with 'Notes and Constraints' view refresh.
+- Fixed home page buttons becoming inactive on certain Windows/Edge configurations.
+- Fixed icons and images selection on Local Module stereotypes.
+- Improved Teamwork status check.
+- Fixes and improvement of the realtime models.
+- Diagrams from previously opened projects don't appear anymore in new projects.
+- Fixes on BPMN Lanes deletion.
+- The "saveProject" service is now accessible through the Module API.
+- Fixes in .bpmn files import feature.
+- Element names can now be displayed on multiple lines in the Links Editor.
+- Links name have been added in the "Unmask Incoming/Outgoing links" command results.
+- The "Symbol" tab has been renamed "Graphical properties" and made more visible.
+- ArchiMate Locations and Groupings are now automatically sorted alphabetically.
+- "Open related diagrams" command results are now sorted alphabetically.
+- New "Display libraries" option allowing to show/hide the libraries in the model browser.
+- Search feature now keeps a history, and metaclass filter definitions are kept during the Modelio session.
+- Upon deleting a Lane, its content is now unmasked in the diagram background.
+
+### Modelio 6.0.0
+
+- New "Modelio Reader link" command which provides the URL of the element in Modelio Reader.
+- New repository format allowing to improve the teamwork feature.
+- Teamwork statuses are now determined asynchronously for improved model unfolding speed.
+- Various improvements in the "Comments" and "Change Requests" views.
+- R4040 audit rule is now triggered when masking elements in ArchiMate views.
+- Fixed an error that could pop-up when the "Libre Office Bridge" wasn't configured.
+- New real-time synchronous models allowing collaborative work without locks, commit and update mechanisms.
+- New "Changes Requests" feature allowing to directly update the model from accepting or refusing change requests made on the server.
+- New "Links matrix" allowing to display the selected links between chosen elements.
+- Various improvements in the "Comments" view.
