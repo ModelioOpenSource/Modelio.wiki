@@ -5,7 +5,6 @@ Package the Modelio application
 -------------------------------
 
 
-
 [[produce-a-modelio-distribution]]
 Produce a Modelio distribution
 ++++++++++++++++++++++++++++++
@@ -13,11 +12,12 @@ Produce a Modelio distribution
 To package the Modelio application, you must use the https://archive.apache.org/dist/maven/maven-3/3.6.0/binaries[maven 3.6.0] tool.
 
 1.  Go to modelio_source workspace directory
-2.  Enter into ‘AGGREGATOR’ directory
+2.  Enter into ‘{YourModelioDirectory}/maven/aggregators/opensource’ directory
 3.  Run the following command
 
 ....
-$ mvn package
+$ export ECLIPSE_WS="{YourModelioDirectory}" 
+$ mvn -P package.all clean install -Dmaven.test.skip=true 
 ....
 
 The build should be finish successfully
@@ -32,7 +32,7 @@ The build should be finish successfully
 [INFO] ------------------------------------------------------------------------
 ....
 
-1.  The packaging products are created into ‘eclipse.resources/products/target/products/’. +
+1.  The packaging products are created into ‘{YourModelioDirectory}/products/opensource/target/products/’. +
 Choose your archive depending on your platform and extract it in some fresh directory and launch Modelio
 
 ....
