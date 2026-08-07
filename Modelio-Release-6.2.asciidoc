@@ -28,7 +28,7 @@ For each type of diagram, specific algorithms are now available to optimally org
 
 You can also take advantage of partial automatic layout: it applies to a selected subset of elements, modifying only their arrangement without affecting others.
 
-![Automatic diagram layout](images/61_image2.png)
+image:images/61_image2.png[Automatic diagram layout]
 
 Multiple algorithms are available, such as tree layout, crossing minimization or removing overlaps between elements for a clearer and more structured result.
 
@@ -38,9 +38,8 @@ And to go further, all these layout features are now accessible to your extensio
 
 Modelio now makes it easier to transform an ArchiMate element from one type to another while preserving its position in the diagrams. Links are automatically adapted to remain compliant with the ArchiMate standard, which greatly simplifies restructuring your models.
 
-![ArchiMate element transformation](images/61_image3.png)
-
-![ArchiMate graphical representation](images/61_image4.png)
+image:images/61_image3.png[ArchiMate element transformation]
+image:images/images/61_image4.png[ArchiMate graphical representation]
 
 The graphical representation of ArchiMate elements has also been updated to ensure better compatibility with the standard and allow imports from third-party tools without graphical modifications. Element names now appear on the same line as their icons.
 
@@ -48,7 +47,7 @@ Finally, links that appear multiple times in the same ArchiMate diagram are now 
 
 ### Links Editor Improvements
 
-![Links editor improvements](images/60_image1.png)
+image:images/60_image1.png[Links editor improvements]
 
 ### Diagram Enhancements
 
@@ -58,7 +57,7 @@ To make it easier to search for elements to unmask in diagrams when creating ele
 
 The incoming/outgoing links unmasking dialog also displays the link name, not just its source or destination. This allows you to find the relevant links more quickly.
 
-![Diagram enhancements](images/60_image2.png)
+image:images/images/60_image2.png[Diagram enhancements]
 
 ## Bug Fixes
 
