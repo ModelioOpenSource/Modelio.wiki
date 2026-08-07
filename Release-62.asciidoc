@@ -34,7 +34,7 @@ Multiple algorithms are available, such as tree layout, crossing minimization or
 
 And to go further, all these layout features are now accessible to your extensions through the module API, providing more automation and integration for your projects (creating diagrams after an import or script, automatic masking/unmasking of upstream and downstream links, etc.).
 
-#### More Flexible and Compliant ArchiMate Modeling
+### More Flexible and Compliant ArchiMate Modeling
 
 Modelio now makes it easier to transform an ArchiMate element from one type to another while preserving its position in the diagrams. Links are automatically adapted to remain compliant with the ArchiMate standard, which greatly simplifies restructuring your models.
 
@@ -50,7 +50,7 @@ Finally, links that appear multiple times in the same ArchiMate diagram are now 
 
 ![Links editor improvements](images/60_image1.png)
 
-#### Diagram Enhancements
+### Diagram Enhancements
 
 Regarding diagrams, graphical options being important, the opening panel is now much more visible in this version.
 
