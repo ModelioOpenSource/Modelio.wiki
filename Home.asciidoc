@@ -20,7 +20,7 @@ You can also join our https://www.modelio.org/forum.html[community forum] if you
 
 Releases Patch Notes
 --------------------
-* *link:Release-62[Modelio 62]*
+* *link:Release-62[Modelio 6.2.0]*
 * *link:Release-541[Modelio 5.4]*
 * *link:Release-531[Modelio 5.3.1]*
 
