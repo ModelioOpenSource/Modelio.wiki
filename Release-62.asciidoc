@@ -2,7 +2,7 @@
 
 ## New Features and Improvements
 
-### A far more powerful search to explore your models ##
+### A far more powerful search to explore your models
 
 The large-scale arrival of business stakeholders in the use of models and documentation brings two new needs: going further in the search for information, and building queries easily.
 
