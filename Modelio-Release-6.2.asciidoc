@@ -14,7 +14,7 @@ You asked us for a query tool that is simpler, more powerful, and requires no pr
 - **Filters on the relationships between elements:** explore the dependencies and connections within your architecture.
 - **Integrated graphical editor:** build your queries with step-by-step guidance, fully autonomously and simply. No query-language skills are required: the power of advanced search is finally accessible to everyone.
 
-![Model query tool](images/62_image1.png)
+image:images/62_image1.png [Model query tool]
 
 For example, the list of applications in production on the SERVPAR server in Paris, or the list of tasks performed by an actor in the processes in production: with this new release, Modelio moves to a new level for running such queries.
 
